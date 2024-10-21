@@ -14,4 +14,9 @@ Nous allons ensuite dans l'interface Disk/ZFS pour creer un nouveau volume avec 
 ## Etape 5
 Nous allons ensuite télécharger un iso de debian (linux) qui va nous servir pour nos VMs plus tard, pour cela nous allons dans le stockage local puis dans ISO Images pour un insérer l'url d'installation de notre ISO.
 ![imageiso](https://github.com/user-attachments/assets/6ae5e2bd-b687-4512-9732-c4d332638a85)
-
+## Etape 6
+Nous allons ensuite créer les 3 VMs qui nous serviront pour le tp sachant que l'objectif est que la VM100 communique avec la VM101 via la VM102. Pour ce faire voici la configuration de notre première VM:
+![image](https://github.com/user-attachments/assets/de9b88e5-2e78-4385-b804-18c17c18e670)
+## Etape 7
+Pour ce qui est des linux bridges qui nous serviront de ponts de communication entre nos VMs c'est pour cela que la VM102 doit être connecté au 2 bridges pour pouvoir servir de routeur entre la VM100 et la VM101. Pour rajouter un réseau une fois la VM crée il vaut se diriger dans la partie Hardware et ajouter une "Network Device"
+![imagevm](https://github.com/user-attachments/assets/166b4496-911f-4da6-9fd9-d3a838eb4f1c)
