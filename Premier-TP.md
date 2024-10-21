@@ -1,22 +1,29 @@
-# ## Voici les étapes qui vous permettront de réaliser le premier tp sans encombres
-## Etape 1 
-Nous avons configuré ce qui était nécessaire à l'installation de proxmox
-![imageproxmox](https://github.com/user-attachments/assets/7ea7d0a8-c691-44c3-b835-346c6c79216a)
-## Etape 2
-Nous allons nous connecter à un bureau distant (via 193.190.65.82 :33891 si vous êtes dans un group 1X ) et dessus nous allons nous connecter au GUI de proxmox dans le navigateur il suffit de mettre http://[suivit de 'ip que nous avons renseigné lors de notre inscription]
-![image](https://github.com/user-attachments/assets/352774d9-4ebe-4081-88e3-1e3464fb9691)
-## Etape 3
-Dans l'interface network de notre hyperviseur nous allons creer deux bridge en linux avec les paramètres par défauts. Ne pas oublier d'appliquer les configuration.
-![image](https://github.com/user-attachments/assets/12c6021f-ba29-48c2-b81a-65e7450dcfa7)
-## Etape 4
-Nous allons ensuite dans l'interface Disk/ZFS pour creer un nouveau volume avec les deux disques disponnibles.
-![image](https://github.com/user-attachments/assets/3b686bd0-293b-4320-902d-20502326c995)
-## Etape 5
-Nous allons ensuite télécharger un iso de debian (linux) qui va nous servir pour nos VMs plus tard, pour cela nous allons dans le stockage local puis dans ISO Images pour un insérer l'url d'installation de notre ISO.
-![imageiso](https://github.com/user-attachments/assets/6ae5e2bd-b687-4512-9732-c4d332638a85)
-## Etape 6
-Nous allons ensuite créer les 3 VMs qui nous serviront pour le tp sachant que l'objectif est que la VM100 communique avec la VM101 via la VM102. Pour ce faire voici la configuration de notre première VM:
-![image](https://github.com/user-attachments/assets/de9b88e5-2e78-4385-b804-18c17c18e670)
-## Etape 7
-Pour ce qui est des linux bridges qui nous serviront de ponts de communication entre nos VMs c'est pour cela que la VM102 doit être connecté au 2 bridges pour pouvoir servir de routeur entre la VM100 et la VM101. Pour rajouter un réseau une fois la VM crée il vaut se diriger dans la partie Hardware et ajouter une "Network Device"
-![imagevm](https://github.com/user-attachments/assets/166b4496-911f-4da6-9fd9-d3a838eb4f1c)
+# Voici les étapes qui vous permettront de réaliser le premier TP sans encombre
+
+## Etape 1  
+Nous avons configuré ce qui était nécessaire à l'installation de proxmox  
+![imageproxmox](https://github.com/user-attachments/assets/7ea7d0a8-c691-44c3-b835-346c6c79216a)  
+
+## Etape 2  
+Nous allons nous connecter à un bureau distant (via 193.190.65.82:33891 si vous êtes dans un groupe 1X) et dessus, nous allons nous connecter au GUI de proxmox dans le navigateur. Il suffit de mettre http://[suivi de l'IP que nous avons renseignée lors de notre inscription].  
+![image](https://github.com/user-attachments/assets/352774d9-4ebe-4081-88e3-1e3464fb9691)  
+
+## Etape 3  
+Dans l'interface network de notre hyperviseur, nous allons créer deux bridges sous Linux avec les paramètres par défaut. N'oubliez pas d'appliquer les configurations.  
+![image](https://github.com/user-attachments/assets/12c6021f-ba29-48c2-b81a-65e7450dcfa7)  
+
+## Etape 4  
+Nous allons ensuite dans l'interface Disk/ZFS pour créer un nouveau volume avec les deux disques disponibles.  
+![image](https://github.com/user-attachments/assets/3b686bd0-293b-4320-902d-20502326c995)  
+
+## Etape 5  
+Nous allons ensuite télécharger une image ISO de Debian (Linux) qui nous servira pour nos VMs plus tard. Pour cela, nous allons dans le stockage local, puis dans ISO Images pour y insérer l'URL d'installation de notre ISO.  
+![imageiso](https://github.com/user-attachments/assets/6ae5e2bd-b687-4512-9732-c4d332638a85)  
+
+## Etape 6  
+Nous allons ensuite créer les 3 VMs qui nous serviront pour le TP, sachant que l'objectif est que la VM100 communique avec la VM101 via la VM102. Pour ce faire, voici la configuration de notre première VM :  
+![image](https://github.com/user-attachments/assets/de9b88e5-2e78-4385-b804-18c17c18e670)  
+
+## Etape 7  
+Pour ce qui est des Linux bridges qui nous serviront de ponts de communication entre nos VMs, c'est pour cela que la VM102 doit être connectée aux 2 bridges pour pouvoir servir de routeur entre la VM100 et la VM101. Pour ajouter un réseau une fois la VM créée, il faut se diriger dans la partie Hardware et ajouter une "Network Device".  
+![imagevm](https://github.com/user-attachments/assets/166b4496-911f-4da6-9fd9-d3a838eb4f1c)  
