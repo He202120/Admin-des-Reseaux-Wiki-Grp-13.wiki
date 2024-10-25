@@ -35,4 +35,4 @@
 
     - [Étape 7](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#etape-7)  
 
-    - [Étape 8](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-8)
+    - [Étape 8](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#etape-8)
