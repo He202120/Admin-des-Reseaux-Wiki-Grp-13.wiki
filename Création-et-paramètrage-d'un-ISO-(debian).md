@@ -1,4 +1,4 @@
-# Manuel d'installation d'une VM Debian dans Proxmox
+# Manuel d'installation d'un ISO Debian dans Proxmox
 
 Ce guide explique comment installer une machine virtuelle (VM) Debian sur Proxmox en téléchargeant une image ISO depuis un lien.
 
