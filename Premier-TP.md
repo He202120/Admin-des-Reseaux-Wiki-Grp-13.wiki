@@ -7,6 +7,14 @@ Pour se connecter, il faut entrer un identifiant de type stu[id group] (par exem
 
 ![image](https://github.com/user-attachments/assets/bf885b20-e6df-4fdd-859b-783ae2b205d1)
 
+### Détails de l'installation:
+
+1) Lors de la configuration IP, prenez l’IP 172.16.0.GID/24 (ex. 172.16.0.39/24) 
+2) La passerelle est 172.16.0.1 
+3) Le DNS est 1.1.1.1 
+4) Le FQDN est hyp-stu-GID1.ephec.lab 
+! Attention à choisir l’interface connectée au bridge lan, vous pouvez trouver la MAC adresse de l’interface dans l’onglet ‘Hardware’ de votre machine virtuelle.
+
 ## Etape 2  
 Nous allons nous connecter à un bureau distant (via 193.190.65.82:33891 si vous êtes dans un groupe 1X) et dessus, nous allons nous connecter au GUI de proxmox dans le navigateur.
 ![image](https://github.com/user-attachments/assets/b54a69c0-385e-4421-ae50-538c4d305a5e)
