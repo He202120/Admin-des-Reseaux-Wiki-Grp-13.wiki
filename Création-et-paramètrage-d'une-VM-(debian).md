@@ -5,9 +5,9 @@ Tout d'abord nous allons nous diriger dans la partie local de l'hyperviseur.
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
-  ![image](https://github.com/user-attachments/assets/f1b33fb3-c4dc-43b5-a99a-2cb4e6f5efde)
-</details>
 
+</details>
+![image](https://github.com/user-attachments/assets/f1b33fb3-c4dc-43b5-a99a-2cb4e6f5efde)
 Par la suite nous allons dans l'interface ISO Images.
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
