@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Home)  
 - [Création d'une VM dans Proxmox](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Création-d'un-VM-dans-proxmox)
-- [Création et paramétrage d'un ISO (Debian)](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Création-et-paramétrage-d'un-ISO-(debian))
+- [Création et paramétrage d'un ISO (Debian)](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian))
 - [Manuel d'installation d'un ISO Debian dans Proxmox](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)#manuel-dinstallation-dun-iso-debian-dans-proxmox)
   - [Étape 1 : Accéder à la section locale de l'hyperviseur](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)#%C3%A9tape-1--acc%C3%A9der-%C3%A0-la-section-locale-de-lhyperviseur)
   - [Étape 2 : Accéder à l'interface des images ISO](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)#%C3%A9tape-2--acc%C3%A9der-%C3%A0-linterface-des-images-iso)
