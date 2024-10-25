@@ -1,5 +1,6 @@
 #Manuel d'installation d'une VM (debian)
 ## Installation de l'ISO debian à partir d'un lien
+![image](https://github.com/user-attachments/assets/f1b33fb3-c4dc-43b5-a99a-2cb4e6f5efde)
 
 Tout d'abord nous allons nous diriger dans la partie local de l'hyperviseur.
 
