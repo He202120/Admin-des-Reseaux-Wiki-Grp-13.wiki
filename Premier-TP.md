@@ -2,7 +2,7 @@
 
 ## Etape 1  
 Dans le menu de navigation à gauche, appelé Server View, on peut voir le centre de données principal nommé Datacenter, qui regroupe plusieurs nœuds, aussi appelés serveurs physiques ou hyperviseurs. Parmi eux, on trouve les hyperviseurs hyp-01, hyp-02, hyp-03, et hyp-04. Actuellement, la machine virtuelle 4131, déployée sur le nœud hyp-stu-131 et associée à un étudiant, est sélectionnée. Cela signifie que l'étudiant travaille spécifiquement sur cette VM, hébergée sur l'hyperviseur hyp-01. Pour accéder à cette interface de gestion, l'étudiant s'est connecté via l'URL de Proxmox, comme visible dans la barre d'adresse en haut du navigateur.
-![image](https://github.com/user-attachments/assets/596a25f7-fe5d-404d-9f9d-e4d49b6a0d62)  
+![image](https://github.com/user-attachments/assets/bf885b20-e6df-4fdd-859b-783ae2b205d1)
 
 ## Etape 2  
 Nous allons nous connecter à un bureau distant (via 193.190.65.82:33891 si vous êtes dans un groupe 1X) et dessus, nous allons nous connecter au GUI de proxmox dans le navigateur. Il suffit de mettre http://[suivi de l'IP que nous avons renseignée lors de notre inscription].  
