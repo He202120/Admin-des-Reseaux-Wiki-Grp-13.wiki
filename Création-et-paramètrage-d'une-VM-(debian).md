@@ -1,45 +1,73 @@
-#Manuel d'installation d'une VM (debian)
-## Installation de l'ISO debian à partir d'un lien
+# Manuel d'installation d'une VM Debian dans Proxmox
 
-Tout d'abord nous allons nous diriger dans la partie local de l'hyperviseur.
+Ce guide explique comment installer une machine virtuelle (VM) Debian sur Proxmox en téléchargeant une image ISO depuis un lien.
+
+---
+
+## Étape 1 : Accéder à la section locale de l'hyperviseur
+
+Tout d'abord, connectez-vous à l'interface web de votre hyperviseur Proxmox et rendez-vous dans la section **local** de l'hyperviseur où vous souhaitez ajouter l'ISO.
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
 
-![image](https://github.com/user-attachments/assets/f1b33fb3-c4dc-43b5-a99a-2cb4e6f5efde)
-
+  ![image](https://github.com/user-attachments/assets/f1b33fb3-c4dc-43b5-a99a-2cb4e6f5efde)
+  
 </details>
 
-Par la suite nous allons dans l'interface ISO Images.
+---
+
+## Étape 2 : Accéder à l'interface des images ISO
+
+Dans la section locale, cliquez sur l'onglet **ISO Images**. Cet onglet vous permet de gérer les fichiers ISO disponibles pour créer des machines virtuelles.
+
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
 
   ![image](https://github.com/user-attachments/assets/8e552c99-f3a3-4be6-8938-d19d8d3943ff)
-
+  
 </details>
 
-Maintenant on va pouvoir l'upload l'ISO que l'on souhaite pour utiliser dans notre VM. Proxmox nous propose deux solutions soit en uploadant directement un ISO que nous avons déjà télécharger sur la machine ou soit en lui donnant un lien d'installation pour une ISO.
+---
+
+## Étape 3 : Télécharger une image ISO
+
+Proxmox vous offre deux options pour ajouter une image ISO :
+1. **Téléverser un fichier ISO** : si vous avez déjà téléchargé une ISO localement sur votre machine.
+2. **Télécharger une ISO via un lien** : Proxmox téléchargera l'ISO à partir d'une URL.
+
+Nous allons choisir la deuxième option pour télécharger une ISO Debian directement depuis le web.
+
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
 
   ![image](https://github.com/user-attachments/assets/ccf71750-3e7d-4751-92aa-186b367d98cc)
-
+  
 </details>
 
+---
 
-Nous allons ici télécharger notre ISO debian depuis un lien. Pour ce faire il nous faut d'abord l'url en appuyant sur Query URL
+## Étape 4 : Télécharger l'ISO Debian via une URL
+
+1. Dans l'interface des images ISO, cliquez sur **URL** pour ajouter un lien vers une ISO.
+2. Appuyez sur **Query URL** pour entrer l'URL de l'image ISO Debian.
+
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
 
   ![image](https://github.com/user-attachments/assets/f058433f-146a-43a6-b566-85a773b3867c)
-
+  
 </details>
 
-Une fois que le lien a été reconnu on nous propose le bouton download.
+---
+
+## Étape 5 : Lancer le téléchargement
+
+Une fois que l'URL de l'ISO Debian a été vérifiée, un bouton **Download** apparaîtra. Cliquez dessus pour lancer le téléchargement de l'ISO directement dans Proxmox.
+
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
 
   ![image](https://github.com/user-attachments/assets/6350f403-9c14-49c4-9129-9d1462cdec56)
-
+  
 </details>
-
