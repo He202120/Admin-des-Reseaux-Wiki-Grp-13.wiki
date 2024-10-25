@@ -24,7 +24,7 @@ Nous allons nous connecter à un bureau distant (via 193.190.65.82:33891 si vous
 
 ## Etape 3
 Il suffit de mettre http://[suivi de l'IP que nous avons renseignée lors de notre inscription].  
-![image](https://github.com/user-attachments/assets/352774d9-4ebe-4081-88e3-1e3464fb9691)  
+![image](https://github.com/user-attachments/assets/d1e594f9-0b4a-4d50-aef8-3ca6e0eba305)  
 
 ## Etape 4  
 Dans l'interface network de notre hyperviseur, nous allons créer deux bridges sous Linux avec les paramètres par défaut. N'oubliez pas d'appliquer les configurations.  
