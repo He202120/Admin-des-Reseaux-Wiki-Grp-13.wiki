@@ -18,7 +18,8 @@
 
 - [Premier TP](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP)  
 
-  - [Étapes du TP](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étapes-du-TP)
+  - [Étapes du TP](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#voici-les-%C3%A9tapes-qui-vous-permettront-de-r%C3%A9aliser-le-premier-tp-sans-encombre)  
+
     - [Étape 1 : Détails de l'installation](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-1-:-Détails-de-l'installation)
       - [Attention particulière](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Attention-particulière)
     - [Étape 2](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-2)
