@@ -8,3 +8,5 @@ Maintenant on va pouvoir l'upload l'ISO que l'on souhaite pour utiliser dans not
 ![image](https://github.com/user-attachments/assets/ccf71750-3e7d-4751-92aa-186b367d98cc)
 Nous allons ici télécharger notre ISO debian depuis un lien. Pour ce faire il nous faut d'abord l'url en appuyant sur Query URL
 ![image](https://github.com/user-attachments/assets/f058433f-146a-43a6-b566-85a773b3867c)
+Une fois que le lien a été reconnu on nous propose le bouton download.
+![image](https://github.com/user-attachments/assets/6350f403-9c14-49c4-9129-9d1462cdec56)
