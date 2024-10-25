@@ -32,7 +32,7 @@ Dans l'interface network de notre hyperviseur, nous allons créer deux bridges s
 
 Une fois dans l'interface network, il vous faudra installer les deux linux bridge avec les paramètre par défault
 
-![image](https://github.com/user-attachments/assets/379b5511-6b7f-4a2e-9d22-84d2eb6ee109)
+![image](https://github.com/user-attachments/assets/2de3494e-fc03-4103-a9f5-c1a78034151d)
 
 N'oublié pas d'appliquer les modifications de la configuration
 
