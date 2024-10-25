@@ -27,7 +27,8 @@
 
     - [Étape 3](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#etape-3)  
 
-    - [Étape 4](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-4)
+    - [Étape 4](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#etape-4)  
+
     - [Étape 5](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-5)
     - [Étape 6](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-6)
     - [Étape 7](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-7)
