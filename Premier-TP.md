@@ -16,7 +16,7 @@ Pour se connecter, il faut entrer un identifiant de type stu[id group] (par exem
 
 ### Attention particulière
 Il faut choisir l’interface connectée au bridge lan, vous pouvez trouver la MAC adresse de l’interface dans l’onglet ‘Hardware’ de votre machine virtuelle.
-![image](https://github.com/user-attachments/assets/436f0ca0-427f-4380-b2d2-8c4a0ee2ba4c)
+![image](https://github.com/user-attachments/assets/d2decf81-6062-4de3-bb07-436ca7ed3654)
 
 ## Etape 2  
 Nous allons nous connecter à un bureau distant (via 193.190.65.82:33891 si vous êtes dans un groupe 1X) et dessus, nous allons nous connecter au GUI de proxmox dans le navigateur.
