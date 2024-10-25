@@ -4,28 +4,33 @@
 Dans le menu de navigation à gauche, appelé Server View, on peut voir le centre de données principal nommé Datacenter, qui regroupe plusieurs nœuds, aussi appelés serveurs physiques ou hyperviseurs. Parmi eux, on trouve les hyperviseurs hyp-01, hyp-02, hyp-03, et hyp-04. Actuellement, la machine virtuelle 4131, déployée sur le nœud hyp-stu-131 et associée à un étudiant, est sélectionnée. Cela signifie que l'étudiant travaille spécifiquement sur cette VM, hébergée sur l'hyperviseur hyp-01. Pour accéder à cette interface de gestion, l'étudiant s'est connecté via l'URL de Proxmox, visible dans la barre d'adresse en haut du navigateur.
 
 Pour se connecter, il faut entrer un identifiant de type stu[id group] (par exemple, stu13) et le mot de passe par défaut Test1234. Une fois connecté, l'étudiant peut accéder à son environnement virtuel dédié.
+
 ![image](https://github.com/user-attachments/assets/bf885b20-e6df-4fdd-859b-783ae2b205d1)
 
 ## Etape 2  
-Nous allons nous connecter à un bureau distant (via 193.190.65.82:33891 si vous êtes dans un groupe 1X) et dessus, nous allons nous connecter au GUI de proxmox dans le navigateur. Il suffit de mettre http://[suivi de l'IP que nous avons renseignée lors de notre inscription].  
+Nous allons nous connecter à un bureau distant (via 193.190.65.82:33891 si vous êtes dans un groupe 1X) et dessus, nous allons nous connecter au GUI de proxmox dans le navigateur.
+![image](https://github.com/user-attachments/assets/b54a69c0-385e-4421-ae50-538c4d305a5e)
+
+## Etape3
+Il suffit de mettre http://[suivi de l'IP que nous avons renseignée lors de notre inscription].  
 ![image](https://github.com/user-attachments/assets/352774d9-4ebe-4081-88e3-1e3464fb9691)  
 
-## Etape 3  
+## Etape 4  
 Dans l'interface network de notre hyperviseur, nous allons créer deux bridges sous Linux avec les paramètres par défaut. N'oubliez pas d'appliquer les configurations.  
 ![image](https://github.com/user-attachments/assets/12c6021f-ba29-48c2-b81a-65e7450dcfa7)  
 
-## Etape 4  
+## Etape 5  
 Nous allons ensuite dans l'interface Disk/ZFS pour créer un nouveau volume avec les deux disques disponibles.  
 ![image](https://github.com/user-attachments/assets/3b686bd0-293b-4320-902d-20502326c995)  
 
-## Etape 5  
+## Etape 6  
 Nous allons ensuite télécharger une image ISO de Debian (Linux) qui nous servira pour nos VMs plus tard. Pour cela, nous allons dans le stockage local, puis dans ISO Images pour y insérer l'URL d'installation de notre ISO.  
 ![imageiso](https://github.com/user-attachments/assets/6ae5e2bd-b687-4512-9732-c4d332638a85)  
 
-## Etape 6  
+## Etape 7  
 Nous allons ensuite créer les 3 VMs qui nous serviront pour le TP, sachant que l'objectif est que la VM100 communique avec la VM101 via la VM102. Pour ce faire, voici la configuration de notre première VM :  
 ![image](https://github.com/user-attachments/assets/de9b88e5-2e78-4385-b804-18c17c18e670)  
 
-## Etape 7  
+## Etape 8  
 Pour ce qui est des Linux bridges qui nous serviront de ponts de communication entre nos VMs, c'est pour cela que la VM102 doit être connectée aux 2 bridges pour pouvoir servir de routeur entre la VM100 et la VM101. Pour ajouter un réseau une fois la VM créée, il faut se diriger dans la partie Hardware et ajouter une "Network Device".  
 ![imagevm](https://github.com/user-attachments/assets/166b4496-911f-4da6-9fd9-d3a838eb4f1c)  
