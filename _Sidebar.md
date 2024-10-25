@@ -8,7 +8,7 @@
   - [Étape 2 : Accéder à l'interface des images ISO](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)#%C3%A9tape-2--acc%C3%A9der-%C3%A0-linterface-des-images-iso)
   - [Étape 3 : Télécharger une image ISO](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)#%C3%A9tape-3--t%C3%A9l%C3%A9charger-une-image-iso)
   - [Étape 4 : Télécharger l'ISO Debian via une URL](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)#%C3%A9tape-4--t%C3%A9l%C3%A9charger-liso-debian-via-une-url)
-  - [Étape 5 : Lancer le téléchargement](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-5-:-Lancer-le-téléchargement)
+  - [Étape 5 : Lancer le téléchargement](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)#%C3%A9tape-5--lancer-le-t%C3%A9l%C3%A9chargement)
 - [Premier TP](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP)
   - [Étapes du TP](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étapes-du-TP)
     - [Étape 1 : Détails de l'installation](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Étape-1-:-Détails-de-l'installation)
