@@ -14,8 +14,8 @@ Pour se connecter, il faut entrer un identifiant de type stu[id group] (par exem
 3) Le DNS est 1.1.1.1 
 4) Le FQDN est hyp-stu-GID1.ephec.lab 
 
-## Etape 1.5
-Attention à choisir l’interface connectée au bridge lan, vous pouvez trouver la MAC adresse de l’interface dans l’onglet ‘Hardware’ de votre machine virtuelle.
+### Attention particulière
+Il faut choisir l’interface connectée au bridge lan, vous pouvez trouver la MAC adresse de l’interface dans l’onglet ‘Hardware’ de votre machine virtuelle.
 ![image](https://github.com/user-attachments/assets/436f0ca0-427f-4380-b2d2-8c4a0ee2ba4c)
 
 ## Etape 2  
