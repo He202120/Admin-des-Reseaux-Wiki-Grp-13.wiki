@@ -27,8 +27,16 @@ Il suffit de mettre http://[suivi de l'IP que nous avons renseignée lors de not
 ![image](https://github.com/user-attachments/assets/d1e594f9-0b4a-4d50-aef8-3ca6e0eba305)  
 
 ## Etape 4  
-Dans l'interface network de notre hyperviseur, nous allons créer deux bridges sous Linux avec les paramètres par défaut. N'oubliez pas d'appliquer les configurations.  
-![image](https://github.com/user-attachments/assets/12c6021f-ba29-48c2-b81a-65e7450dcfa7)  
+Dans l'interface network de notre hyperviseur, nous allons créer deux bridges sous Linux avec les paramètres par défault. N'oubliez pas d'appliquer les configurations.
+![image](https://github.com/user-attachments/assets/12c6021f-ba29-48c2-b81a-65e7450dcfa7)
+
+Une fois dans l'interface network, il vous faudra installer les deux linux bridge avec les paramètre par défault
+
+![image](https://github.com/user-attachments/assets/379b5511-6b7f-4a2e-9d22-84d2eb6ee109)
+
+N'oublié pas d'appliquer les modifications de la configuration
+
+![image](https://github.com/user-attachments/assets/241980be-d6fa-4ee7-bedc-8b177fd72d5a)
 
 ## Etape 5  
 Nous allons ensuite dans l'interface Disk/ZFS pour créer un nouveau volume avec les deux disques disponibles.  
