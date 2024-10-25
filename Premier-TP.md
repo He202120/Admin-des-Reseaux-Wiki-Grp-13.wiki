@@ -1,7 +1,9 @@
 # Voici les étapes qui vous permettront de réaliser le premier TP sans encombre
 
 ## Etape 1  
-Dans le menu de navigation à gauche, appelé Server View, on peut voir le centre de données principal nommé Datacenter, qui regroupe plusieurs nœuds, aussi appelés serveurs physiques ou hyperviseurs. Parmi eux, on trouve les hyperviseurs hyp-01, hyp-02, hyp-03, et hyp-04. Actuellement, la machine virtuelle 4131, déployée sur le nœud hyp-stu-131 et associée à un étudiant, est sélectionnée. Cela signifie que l'étudiant travaille spécifiquement sur cette VM, hébergée sur l'hyperviseur hyp-01. Pour accéder à cette interface de gestion, l'étudiant s'est connecté via l'URL de Proxmox, comme visible dans la barre d'adresse en haut du navigateur.
+Dans le menu de navigation à gauche, appelé Server View, on peut voir le centre de données principal nommé Datacenter, qui regroupe plusieurs nœuds, aussi appelés serveurs physiques ou hyperviseurs. Parmi eux, on trouve les hyperviseurs hyp-01, hyp-02, hyp-03, et hyp-04. Actuellement, la machine virtuelle 4131, déployée sur le nœud hyp-stu-131 et associée à un étudiant, est sélectionnée. Cela signifie que l'étudiant travaille spécifiquement sur cette VM, hébergée sur l'hyperviseur hyp-01. Pour accéder à cette interface de gestion, l'étudiant s'est connecté via l'URL de Proxmox, visible dans la barre d'adresse en haut du navigateur.
+
+Pour se connecter, il faut entrer un identifiant de type stu[id group] (par exemple, stu13) et le mot de passe par défaut Test1234. Une fois connecté, l'étudiant peut accéder à son environnement virtuel dédié.
 ![image](https://github.com/user-attachments/assets/bf885b20-e6df-4fdd-859b-783ae2b205d1)
 
 ## Etape 2  
