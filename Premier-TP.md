@@ -41,6 +41,8 @@ N'oublié pas d'appliquer les modifications de la configuration
 ## Etape 5  
 Nous allons ensuite dans l'interface Disk/ZFS pour créer un nouveau volume avec les deux disques disponibles.  
 ![image](https://github.com/user-attachments/assets/3b686bd0-293b-4320-902d-20502326c995)  
+Il vous faudra trouver un nom et passer le RAID level en Mirror et par le suite sélectionner les deux disque disponible. Appuyé ensuite sur Create
+![image](https://github.com/user-attachments/assets/3a9d2726-c9b8-482f-bc0e-cb6f9de8101c)
 
 ## Etape 6  
 Nous allons ensuite télécharger une image ISO de Debian (Linux) qui nous servira pour nos VMs plus tard. Pour cela, nous allons dans le stockage local, puis dans ISO Images pour y insérer l'URL d'installation de notre ISO.  
