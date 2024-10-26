@@ -5,7 +5,7 @@
 
 ## Réalisation de la configuration
 
-- [Premier TP](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP)  
+- [Configuration d'un hyperviseur et création d'un réseau de VMs](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP)  
 
 ## Documentation utiles à la configuration
 
