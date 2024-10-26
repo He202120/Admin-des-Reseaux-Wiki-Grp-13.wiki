@@ -49,7 +49,7 @@ Il vous faudra trouver un nom et passer le RAID level en Mirror et par le suite 
 
 ## Etape 6  
 Nous allons ensuite télécharger une image ISO de Debian (Linux) qui nous servira pour nos VMs plus tard. Pour cela, nous allons dans le stockage local, puis dans ISO Images pour y insérer l'URL d'installation de notre ISO.  
-![imageiso](https://github.com/user-attachments/assets/6ae5e2bd-b687-4512-9732-c4d332638a85)  
+voir lien suivant : [Documentation d'installation d'un ISO](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian)) 
 
 ## Etape 7  
 Nous allons ensuite créer les 3 VMs qui nous serviront pour le TP, sachant que l'objectif est que la VM100 communique avec la VM101 via la VM102. Pour ce faire, voici la configuration de notre première VM :  
