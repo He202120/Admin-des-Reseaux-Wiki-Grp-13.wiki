@@ -149,15 +149,15 @@ Arpès avoir relancé vos machine, vous pouvez vérifier sur chaque machine si v
 <details>
   <summary>➤ Cliquez ici pour afficher la configuration de la machine 1</summary>
   
-  ![image](https://github.com/user-attachments/assets/a2130e7b-2800-49f1-8d94-27706a59cea6)
+  ![image](https://github.com/user-attachments/assets/45e3c765-5fab-4644-9378-8ce401648425)
 </details>
 <details>
   <summary>➤ Cliquez ici pour afficher la configuration de la machine 2</summary>
   
-  ![image](https://github.com/user-attachments/assets/c2d5441c-e20a-4405-9044-3be80ef5aeb2)
+  ![image](https://github.com/user-attachments/assets/9c2aedd1-8c15-40ad-b990-a042fee0c78e)
 </details>
 <details>
   <summary>➤ Cliquez ici pour afficher la configuration de la machine 3</summary>
   
-  ![image](https://github.com/user-attachments/assets/9289fd50-1247-44dd-a85e-0643c7eb2475)
+  ![image](https://github.com/user-attachments/assets/ce6b2d12-0ca5-4ed7-86ac-1e8b748b030c)
 </details> 
