@@ -170,3 +170,12 @@ Vérification de la connexion entre la VM 1 et la VM 2 en passant par la VM 3 (r
   
   ![image](https://github.com/user-attachments/assets/a44b82ef-e9cb-407b-9226-9578beda09b6)
 </details> 
+
+Et nous pouvons aussi vérifier la connection dans l'autre sens c'est-à-dire depuis la machine 2 ping la machine 1 à l'aide de la commande `ping 172.16.1.2` et voici ce que ça donne:
+
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+  ![image](https://github.com/user-attachments/assets/5f1c7f00-6c4a-4eeb-bce7-98eda8124ce7)
+</details> 
+
