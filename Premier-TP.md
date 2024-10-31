@@ -163,7 +163,7 @@ Arpès avoir relancé vos machine, vous pouvez vérifier sur chaque machine si v
 </details> 
 
 ## Etape 10 
-Verification de la connection entre la VM 1 et la VM 2 en passant par la VM 3 (routeur). Pour ce faire nous allons utiliser la commande `ping [ip de destination]`, effectuons cela en nous connectant sur la machine 1 et esseyons de ping la machine 2 avec la commande `ping 172.16.2.2` et observez si les packets arrivent a destination comme ceci:
+Vérification de la connexion entre la VM 1 et la VM 2 en passant par la VM 3 (routeur). Pour ce faire, nous allons utiliser la commande `ping [ip de destination]`, effectuons cela en nous connectant sur la machine 1 et essayons de ping la machine 2 avec la commande `ping 172.16.2.2` et observons si les packets arrivent à destination comme ceci:
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
