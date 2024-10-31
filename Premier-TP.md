@@ -84,3 +84,80 @@ Pour les **Linux bridges** qui nous serviront de ponts de communication entre le
   
   ![image](https://github.com/user-attachments/assets/166b4496-911f-4da6-9fd9-d3a838eb4f1c)
 </details>
+
+## Étape 9  
+Nous allons devoir attribuer des ips fixe a nos VMs pour qu'elles puissent se pinger par la suite. Pour cela il faut aller modifier le fichier `/etc/network/interfaces` à l'aide de la commande `nano /etc/network/interfaces`et y ajouter ceci pour:
+
+### La VM 1
+Voici la configuration a mettre pour la VM 1
+
+```
+#The loopback network interface
+auto lo
+iface lo inet loopback
+
+#Primary network interface for VM1
+allow-hotplug ens18
+iface ens18 inet static
+    address 172.16.1.2/24
+    gateway 172.16.1.3   # Pointage vers VM3 pour le routage
+    dns-nameservers 172.16.1.3   # DNS aussi sur VM3
+```
+
+### La VM 2
+Voici la configuration a mettre pour la VM 2
+
+```
+# The loopback network interface
+auto lo
+iface lo inet loopback
+
+# Primary network interface for VM2
+allow-hotplug ens18
+iface ens18 inet static
+    address 172.16.2.2/24
+    gateway 172.16.2.3   # Pointage vers VM3 pour le routage
+    dns-nameservers 172.16.2.3   # DNS aussi sur VM3
+```
+
+### La VM 3
+Voici la configuration a mettre pour la VM 3
+
+```
+# The loopback network interface
+auto lo
+iface lo inet loopback
+
+# Interface réseau pour vmbr1
+allow-hotplug ens18
+iface ens18 inet static
+    address 172.16.1.3/24
+    # Pas de gateway ici pour éviter les conflits, car VM3 agit comme routeur
+
+# Interface réseau pour vmbr2
+allow-hotplug ens19
+iface ens19 inet static
+    address 172.16.2.3/24
+    # Pas de gateway ici non plus
+
+# DNS configuration (optionnel, peut être personnalisé si nécessaire)
+dns-nameservers 172.16.2.3  # Réglé sur lui-même pour gérer le DNS
+```
+### Verification de la configuration
+Arpès avoir relancé vos machine, vous pouvez vérifier sur chaque machine si vous avez une ip attribué à l'aide de la commande `ip address` ou `ip a`
+
+<details>
+  <summary>➤ Cliquez ici pour afficher la configuration de la machine 1</summary>
+  
+  ![image](https://github.com/user-attachments/assets/a2130e7b-2800-49f1-8d94-27706a59cea6)
+</details>
+<details>
+  <summary>➤ Cliquez ici pour afficher la configuration de la machine 2</summary>
+  
+  ![image](https://github.com/user-attachments/assets/c2d5441c-e20a-4405-9044-3be80ef5aeb2)
+</details>
+<details>
+  <summary>➤ Cliquez ici pour afficher la configuration de la machine 3</summary>
+  
+  ![image](https://github.com/user-attachments/assets/9289fd50-1247-44dd-a85e-0643c7eb2475)
+</details> 
