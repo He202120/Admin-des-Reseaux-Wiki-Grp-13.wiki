@@ -1,1 +1,2 @@
-Welcome to the Admin-des-Reseaux-Wiki-Grp-13 wiki!
+Bienvenu sur le wiki Admin-des-Reseaux-Wiki-Grp-13!
+Managé par Z.Wilfried et C.Martin
