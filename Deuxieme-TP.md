@@ -6,7 +6,7 @@ Pour ce faire il faut tout simple se rendre dans l'interface console de votre hy
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
   
-  ![image](https://github.com/user-attachments/assets/af70efb8-603f-4e8a-83e0-3bde3b3ffb7c)
+  ![image](https://github.com/user-attachments/assets/56687549-fbc3-4417-89f1-d5fe391b4bcb)
 </details>
 
 ### Comment savoir à quelle Linux bridge l'adresse max est-elle associée ?
