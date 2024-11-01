@@ -35,14 +35,10 @@ Voici le tableau de l'hyperviseur 2 créé à l'instant reprennant : son adresse
 <!--StartFragment-->
 Numéro d'interface | Interface Linux (Nom) | Adresse MAC | Bridge associé | Type
 -- | -- | -- | -- | --
-2 | enps6s18 | bc:24:11:65:52:d0 | mgmt | Physique
-3 | enps6s19 | bc:24:11:9e:ef:c9 | mig | Physique
-11 | enps6s21 | bc:24:11:1f:81:70 | lan | Physique
-12 | enp6s20 | bc:24:11:a9:8d:f3 | san | Physique
-5 | vmbr0 | bc:24:11:65:52:d0 | mgmt | Bridge virtuel
-6 | vmbr1 | ee:7c:d0:c2:f2:2f | / | Bridge virtuel
-13 | vmbr2 | 16:e6:44:33:3f:6d | / | Bridge virtuel
-
-
+2 | enps6s18 | bc:24:11:c1:40:6d | mgmt | Physique
+3 | enps6s19 | bc:24:11:e3:49:f0 | mig | Physique
+4 | enps6s20 | bc:24:11:06:ed:4d | san | Physique
+5 | enp6s21 | bc:24:11:d3:e4:c0 | lan | Physique
+6 | vmbr0 | bc:24:11:c1:40:6d | mgmt | Bridge virtuel
 
 <!--EndFragment-->
