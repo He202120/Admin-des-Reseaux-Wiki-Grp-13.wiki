@@ -47,6 +47,8 @@ Ouvrez ensuite un nouvel onglet et connectez-vous à votre autre proxmox via : `
 
 </details>
 
+## Configuration des bridges de l'hyperviseur 1 (hyp-stu-13)
+
 Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèdait déjà des VMs). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network:
 
 <details>
@@ -56,9 +58,11 @@ Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèda
 
 </details>
 
+***
+
 ### Bridge san
 
-vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer, vous devez vous retrouver sur un interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
+Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer, vous devez vous retrouver sur un interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
@@ -74,6 +78,8 @@ Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Li
 
 ![image](https://github.com/user-attachments/assets/b8b48084-1ca2-44d9-ac7b-5c2e354cea90)
 
+***
+
 ### Bridge migration
 
 Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **migration** en suivant ces étapes:
@@ -82,3 +88,12 @@ Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant cr�
 
 ![image](https://github.com/user-attachments/assets/333bcaa5-ddb8-42e0-90d9-c9ff78461cbd)
 
+***
+
+### Bridge lan
+Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **lan** en suivant ces étapes:
+* Ne lui donnez pas d’IP 
+* Activez les VLANs dessus 
+* Liez-le avec l’interface physique connectée au réseau ‘lan’ 
+
+![image](https://github.com/user-attachments/assets/f33cee58-906c-45e3-a234-065e993ea2a1)
