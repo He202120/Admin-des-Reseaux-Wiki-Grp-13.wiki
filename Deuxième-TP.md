@@ -27,10 +27,19 @@ Nous allons nous connecter à un bureau distant (via `193.190.65.82:33891` si vo
   ![image](https://github.com/user-attachments/assets/b54a69c0-385e-4421-ae50-538c4d305a5e)
 </details>
 
-Une fois sur l'interface, Il suffit de mettre l'URL suivante dans le navigateur : `http://[IP que nous avons renseignée lors de notre inscription]`.
+Une fois sur l'interface, Il suffit de mettre l'URL suivante dans le navigateur : `http://[IP que nous avons renseignée lors de notre inscription à proxmox]`.
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
   
   ![image](https://github.com/user-attachments/assets/d1e594f9-0b4a-4d50-aef8-3ca6e0eba305)
+</details>
+
+Ouvrez ensuite un nouvel onglet et connectez-vous à votre autre proxmox via : `http://[IP que nous avons renseignée lors de notre 2ème inscription à proxmox]`
+
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+![image](https://github.com/user-attachments/assets/119e9992-b08a-45ba-9f6a-63d20da0871d)
+
 </details>
