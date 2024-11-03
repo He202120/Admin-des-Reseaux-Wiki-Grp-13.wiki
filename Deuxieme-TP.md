@@ -76,4 +76,8 @@ Puis, nous avons configuré le cluster pour utiliser le réseau de migration une
 Nous avons créé un nouvel espace de stockage iSCSI en suivant ce chemin : `Datacenter > Storage > Add > iSCSI`. Plus de détails sur l'image ci-dessous.     
 
 ### 1.2 - Création d'un nouveau LVM   
-Nous avons créé un nouveau LVM au niveau du datacenter en suivant ce chemin : `Datacenter > Storage > Add > LVM`, puis nous avons suivi les différentes options suivantes.
+Nous avons créé un nouveau LVM au niveau du datacenter en suivant ce chemin : `Datacenter > Storage > Add > LVM`, puis nous avons suivi les différentes options suivantes.  
+Option 1 : disque iSCSI comme stockage de base.
+Option 2 : volume de base `CH 00 ID 0 LUN 13`.
+Option 3 : volume du groupe 13.
+Option 4 : nous avons laissé All (No restrictions)
