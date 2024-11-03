@@ -144,7 +144,7 @@ iface ens19 inet static
 dns-nameservers 172.16.2.3  # Réglé sur lui-même pour gérer le DNS
 ```
 ### Verification de la configuration
-Arpès avoir relancé vos machine, vous pouvez vérifier sur chaque machine si vous avez une ip attribué à l'aide de la commande `ip address` ou `ip a`
+Après avoir relancé vos machine, vous pouvez vérifier sur chaque machine si vous avez une ip attribué à l'aide de la commande `ip address` ou `ip a`
 
 <details>
   <summary>➤ Cliquez ici pour afficher la configuration de la machine 1</summary>
