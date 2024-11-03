@@ -41,4 +41,8 @@ Numéro d'interface | Interface Linux (Nom) | Adresse MAC | Bridge associé | Ty
 5 | enp6s21 | bc:24:11:d3:e4:c0 | lan | Physique
 6 | vmbr0 | bc:24:11:c1:40:6d | mgmt | Bridge virtuel
 
-<!--EndFragment-->
+<!--EndFragment-->    
+
+## Création de trois nouveaux Linux bridges sur chacun de nos Proxmox.   
+Nous avons commencé par créer le premier pont Linux, appelé **san**, comme vous l'avez demandé, avec l'attribution de l'adresse IP suivante : **10.250.13.13/24**.  
+
