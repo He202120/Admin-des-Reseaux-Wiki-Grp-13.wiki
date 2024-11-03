@@ -69,3 +69,8 @@ Nous avons utilisé les différentes informations que nous avons récupérées a
 
 ### 1.4- Configuration du réseau de migration   
 Puis, nous avons configuré le cluster pour utiliser le réseau de migration une fois qu'il migre des machines. En suivant ce chemin : **Datacenter > Options > Migration Settings**.
+
+## Configuration du SAN   
+
+### 1.1 - Nouvel espace de stockage  
+Nous avons créé un nouvel espace de stockage iSCSI en suivant ce chemin : **Datacenter > Storage > Add > iSCSI**.
