@@ -1,2 +1,2 @@
 ## Schéma de notre configuration
-Voici le schéma réseau 
+Voici le schéma réseau de notre configuration, nous avons donc 2 zone différentes qui sont tout simplement nos 2 hyperviseurs (hyp-stu-131 et hyp-stu-13) qui tournent tout les deux sous proxmox. Nos deux hyperviseurs possèdent 4 linux bridges qui sont lan, san, mig (migration) et vmbr0. Le bridge vmbr0 (mgmt) nous permet de faire la connexion à Internet, il utilise pour cela la jump13 qui possède d'ip `192.190.65.82` et utilise le port `33891`. Le bridge lan nous sert de lien entre nos deux hyperviseurs et permet entre autres de faire la connexion entre nos machines pour qu'elles puissent se ping.
