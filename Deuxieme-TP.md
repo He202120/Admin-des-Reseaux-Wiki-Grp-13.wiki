@@ -59,6 +59,13 @@ Auquel nous n'avons pas attribué d'adresse IP, et nous avons activé les VLANs,
 ## Création du cluster  
 
 ### 1.1- cluster
-Nous sommes allés dans notre premier hyperviseur pour créer un **cluster**, puis nous avons suivi le chemin suivant pour accéder à l'onglet Créer un cluster : (Datacenter > Cluster > Créer Cluster).  
+Nous sommes allés dans notre premier hyperviseur pour créer un **cluster**, puis nous avons suivi le chemin suivant pour accéder à l'onglet Créer un cluster : **Datacenter > Cluster > Créer Cluster**.  
 
-### 1.2 Récupération des informations 
+### 1.2- Récupération des informations 
+Nous avons dû récupérer les différentes informations pour pouvoir rejoindre le cluster en suivant ce chemin : **Datacenter > Cluster > Join Information.**  
+
+### 1.3 - Joindre le second hyperviseur  
+Nous avons utilisé les différentes informations que nous avons récupérées au point précédent pour rejoindre le cluster depuis le second hyperviseur en suivant ce chemin : **Datacenter > Cluster > Join Cluster**.   
+
+### 1.4- Configuration du réseau de migration   
+Puis, nous avons configuré le cluster pour utiliser le réseau de migration une fois qu'il migre des machines. En suivant ce chemin : **Datacenter > Options > Migration Settings**.
