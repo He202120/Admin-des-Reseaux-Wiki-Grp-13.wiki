@@ -43,6 +43,22 @@ Numéro d'interface | Interface Linux (Nom) | Adresse MAC | Bridge associé | Ty
 
 <!--EndFragment-->    
 
-## Création de trois nouveaux Linux bridges sur chacun de nos Proxmox.   
-Nous avons commencé par créer le premier pont Linux, appelé **san**, comme vous l'avez demandé, avec l'attribution de l'adresse IP suivante : **10.250.13.13/24**.  
+## Création de trois nouveaux Linux bridges sur chacun de nos Proxmox. 
+### 1.1- création premier linux bridges    
+Nous avons p créer le premier pont Linux, appelé **san**, comme vous l'avez demandé,  
+Le schéma ci-dessous en dit plus.
+   
+### 1.2- création premier linux bridges    
+Nous avons créé le deuxième linux bridges, que nous avons appelé **migration** 
+Le schéma ci-dessous en dit plus.    
 
+### 1.3- création premier linux bridges  
+Nous avons créé le deuxième linux bridges, que nous avons appelé migration **lan**  
+Auquel nous n'avons pas attribué d'adresse IP, et nous avons activé les VLANs, comme le montre le schéma ci-dessous.   
+
+## Création du cluster  
+
+### 1.1- cluster
+Nous sommes allés dans notre premier hyperviseur pour créer un **cluster**, puis nous avons suivi le chemin suivant pour accéder à l'onglet Créer un cluster : (Datacenter > Cluster > Créer Cluster).  
+
+### 1.2 Récupération des informations 
