@@ -77,7 +77,17 @@ Nous avons créé un nouvel espace de stockage iSCSI en suivant ce chemin : `Dat
 
 ### 1.2 - Création d'un nouveau LVM   
 Nous avons créé un nouveau LVM au niveau du datacenter en suivant ce chemin : `Datacenter > Storage > Add > LVM`, puis nous avons suivi les différentes options suivantes.    
-Option 1 : disque iSCSI comme stockage de base.  
-Option 2 : volume de base `CH 00 ID 0 LUN 13`.   
-Option 3 : volume du groupe 13.   
-Option 4 : nous avons laissé All (No restrictions)   
+**Option 1** : disque iSCSI comme stockage de base.  
+**Option 2** : volume de base `CH 00 ID 0 LUN 13`.   
+**Option 3** : volume du groupe 13.   
+**Option 4** : nous avons laissé All (No restrictions)  
+
+## Validation   
+
+### 1.1 - Vérification du ping entre les machines  
+
+### 1.2 - Déplacer l'interface vers le nouveau pont Linux LAN  
+
+### 1.3 -   
+
+### 1.4 - Vérification du ping entre les différentes machines
