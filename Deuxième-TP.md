@@ -46,3 +46,5 @@ Ouvrez ensuite un nouvel onglet et connectez-vous à votre autre proxmox via : `
 ![image](https://github.com/user-attachments/assets/119e9992-b08a-45ba-9f6a-63d20da0871d)
 
 </details>
+
+Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèdait déjà des VMs). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](ds))
