@@ -179,3 +179,10 @@ Et nous pouvons aussi vérifier la connection dans l'autre sens c'est-à-dire de
   ![image](https://github.com/user-attachments/assets/5f1c7f00-6c4a-4eeb-bce7-98eda8124ce7)
 </details> 
 
+Il faut aussi vérifier si la connexion à internet est possible aussi avec la commande `ping 8.8.8.8` normalement la connexion doit être reçu par la machine 1 via la machine 3 qui est connectée à vmbr0.
+
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+  ![image](https://github.com/user-attachments/assets/9ae1bd01-629d-4a87-8f30-cd23086f3dd2)
+</details> 
