@@ -73,4 +73,7 @@ Puis, nous avons configuré le cluster pour utiliser le réseau de migration une
 ## Configuration du SAN   
 
 ### 1.1 - Nouvel espace de stockage  
-Nous avons créé un nouvel espace de stockage iSCSI en suivant ce chemin : `Datacenter > Storage > Add > iSCSI`.
+Nous avons créé un nouvel espace de stockage iSCSI en suivant ce chemin : `Datacenter > Storage > Add > iSCSI`. Plus de détails sur l'image ci-dessous.     
+
+### 1.2 - Création d'un nouveau LVM   
+Nous avons créé un nouveau LVM au niveau du datacenter en suivant ce chemin : `Datacenter > Storage > Add > LVM`, puis nous avons suivi les différentes options suivantes.
