@@ -6,7 +6,7 @@
 ## Réalisation de la configuration
 
 - [Configuration d'un hyperviseur et création d'un réseau de VMs (tp1)](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP)  
-- [Configuration d'un cluster composé de deux proxmox](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Deuxieme-TP)
+- [Configuration d'un cluster composé de deux proxmox](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Deuxi%C3%A8me-TP)
 ## Documentation utiles à la configuration
 
 - [Création d'une VM dans Proxmox](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Création-d'un-VM-dans-proxmox)
