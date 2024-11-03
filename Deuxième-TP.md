@@ -19,7 +19,10 @@ deb http://security.debian.org/debian-security bookworm-security main contrib
 **Vous pouvez maintenant répeter cela pour l'autre machine hyperviseur**.
 
 ## Etape 3
-Nous allons nous connecter à un bureau distant (via `193.190.65.82:33891` si vous êtes dans un groupe **1X**) et ensuite accéder à l'interface GUI de Proxmox via un navigateur.
+Nous allons nous connecter à un bureau distant (via `193.190.65.82:33891` si vous êtes dans un groupe **1X**) et ensuite accéder à l'interface GUI de Proxmox via un navigateur. ou autre option 
+* `193.190.65.82:33892` si vous êtes dans un group **2X** 
+* `193.190.65.82:33893` si vous êtes dans un group **3X** 
+* `193.190.65.82:33894` si vous êtes dans un group **4X** 
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
