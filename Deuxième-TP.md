@@ -47,7 +47,7 @@ Ouvrez ensuite un nouvel onglet et connectez-vous à votre autre proxmox via : `
 
 </details>
 
-## Configuration des bridges de l'hyperviseur 1 (hyp-stu-13)
+## Configuration des bridges de l'hyperviseur 1 (hyp-stu-GID)
 
 Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèdait déjà des VMs). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network:
 
@@ -62,7 +62,7 @@ Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèda
 
 ### Bridge san
 
-Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer, vous devez vous retrouver sur un interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
+Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
@@ -97,3 +97,45 @@ Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant cr�
 * Liez-le avec l’interface physique connectée au réseau ‘lan’ 
 
 ![image](https://github.com/user-attachments/assets/f33cee58-906c-45e3-a234-065e993ea2a1)
+
+## Configuration des bridges de l'hyperviseur 2 (hyp-stu-1GID)
+
+Nous allons maintenant faire l'hyperviseur 2 (celui qui vient d'être créé). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network:
+
+### Bridge san
+
+Vous devez maintenant comme pour l'hyp 1 trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
+
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+![image](https://github.com/user-attachments/assets/a6e754b8-66a3-4d56-a363-3241d62779b1)
+
+</details>
+
+Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Linux Bridge en cliquant sur Create. Nous allons commencer par créer le Bridge **san** en suivant ces étapes:
+* Donnez-lui l’IP 10.250.HYPID.2GID 
+* Liez-le avec l’interface physique connectée au réseau ‘san’ 
+* Mettez le MTU à 9000 
+
+![image](https://github.com/user-attachments/assets/26f30a48-8172-4117-9c3c-0ec33a72c925)
+
+***
+
+### Bridge migration
+
+Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **migration** en suivant ces étapes:
+* Donnez-lui l’IP 10.250.GID.2GID
+* Liez-le avec l’interface physique connectée au réseau ‘mig’
+
+![image](https://github.com/user-attachments/assets/3ab11256-4592-4f4a-825d-d88a1be4b8ab)
+
+***
+
+### Bridge lan
+Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **lan** en suivant ces étapes:
+* Ne lui donnez pas d’IP 
+* Activez les VLANs dessus 
+* Liez-le avec l’interface physique connectée au réseau ‘lan’ 
+
+![image](https://github.com/user-attachments/assets/2f1c7748-828f-468a-b5ea-e3e5f89116f3)
