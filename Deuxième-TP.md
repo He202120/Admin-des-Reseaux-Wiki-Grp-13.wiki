@@ -51,7 +51,12 @@ Ouvrez ensuite un nouvel onglet et connectez-vous à votre autre proxmox via : `
 
 Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèdait déjà des VMs). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network:
 
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
 ![image](https://github.com/user-attachments/assets/94e02b6e-75d1-437f-9001-fc3de9c41a41)
+
+</details>
 
 ***
 
@@ -59,12 +64,7 @@ Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèda
 
 Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
 
-<details>
-  <summary>➤ Cliquez ici pour afficher l'image</summary>
-  
 ![image](https://github.com/user-attachments/assets/a6e754b8-66a3-4d56-a363-3241d62779b1)
-
-</details>
 
 Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Linux Bridge en cliquant sur Create. Nous allons commencer par créer le Bridge **san** en suivant ces étapes:
 * Donnez-lui l’IP 10.250.HYPID.GID 
