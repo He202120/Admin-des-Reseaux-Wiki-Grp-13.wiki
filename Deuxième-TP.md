@@ -56,6 +56,8 @@ Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèda
 
 </details>
 
+### Bridge san
+
 vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer, vous devez vous retrouver sur un interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
 
 <details>
@@ -70,5 +72,13 @@ Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Li
 * Liez-le avec l’interface physique connectée au réseau ‘san’ 
 * Mettez le MTU à 9000 
 
-![image](https://github.com/user-attachments/assets/0cad0540-10ff-4f7b-b879-de3579fae427)
+![image](https://github.com/user-attachments/assets/b8b48084-1ca2-44d9-ac7b-5c2e354cea90)
+
+### Bridge migration
+
+Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **migration** en suivant ces étapes:
+* Donnez-lui l’IP 10.250.GID.GID
+* Liez-le avec l’interface physique connectée au réseau ‘mig’
+
+![image](https://github.com/user-attachments/assets/333bcaa5-ddb8-42e0-90d9-c9ff78461cbd)
 
