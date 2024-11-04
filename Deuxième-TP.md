@@ -136,3 +136,14 @@ NE pas oublier d'appliquer votre configuration en cliquant sur Apply Configurati
 
 ![image](https://github.com/user-attachments/assets/15202c83-1045-4591-a7a1-fa2b89fcfc79)
 
+## Etape 4
+
+Vous allez devoir creer un cluster pour cela je vous conseil de suivre ce tutoriel : [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-d'un-cluster)
+
+## Etape 5
+
+Il nous faut configurez le cluster pour utiliser le réseau migration lorsqu’il migre des machines. Pour cela dirigez-vous dans **Datacenter** puis dans **Options** et enfin double cliquez sur **Migration Settings**. Un fenêtre va alors s'ouvrir et vous devez selection le réseau **migration**
+
+![image](https://github.com/user-attachments/assets/dd4012b3-1451-41fc-8b34-c710285863b4)
+
+## Etape 6
