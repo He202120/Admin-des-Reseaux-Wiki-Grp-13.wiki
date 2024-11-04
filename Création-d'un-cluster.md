@@ -28,3 +28,7 @@ Maintenant dans une nouvelle fenêtre de votre navigateur, connectez-vous à vot
 Vous allez arriver sur cette fenêtre ci-jointe, vous devez alors copier le code que vous aviez copier à l'étape précédente et ajouter votre mot de passe qui vous permet de vous connecter à votre proxmox. Vous pouvez ensuite cliquer sur **Join 'cluster-GID'**
 
 ![image](https://github.com/user-attachments/assets/b5d01e1a-6a40-4014-8732-33415ceece0a)
+
+## Etape Supplémentair en cas de problème
+
+Il peut parfois arriver parfois qu'après avoir appuis sur **Join** vous allez recevoir un message d'erreur pour corriger cela il vous faudra redemarrer vos deux hyperviseur. Cela devrai à présent fonctionner si vous essayez de joindre le cluster.
