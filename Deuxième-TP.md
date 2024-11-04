@@ -154,5 +154,7 @@ Nous allons maintenant migrer une VM vers l'autre hyperviseur dans notre cas nou
 
 ![image](https://github.com/user-attachments/assets/57cb6c6a-9aae-47c1-aadf-3f56a8e91d64)
 
-Nous allons maintenant supprimer le réseau qui est connecté au vmbr0
- 
+Nous allons maintenant supprimer le réseau qui est connecté au vmbr1, il devrait ressembler à l'image ci-dessous. Pour ce faire selectionné le et cliqué sur **Remove** juste au-dessus.
+
+![image](https://github.com/user-attachments/assets/90764395-a0c9-4efd-b78c-280c869fcf01)
+
