@@ -158,10 +158,6 @@ Nous allons maintenant supprimer le réseau qui est connecté au vmbr1, il devra
 
 ![image](https://github.com/user-attachments/assets/90764395-a0c9-4efd-b78c-280c869fcf01)
 
-Vous pouvez ensuite ajouter un nouveau réseau et y associer le **lan** comme ceci:
-
-![image](https://github.com/user-attachments/assets/9f2f9769-3c8b-4a99-b77d-5a1ec24283f2)
-
 Tant que nous sommes dans le menu Hardware, nous devons modifier **CD/DVD Drive** et selectionné **Do not use any media** comme ceci:
 
 ![image](https://github.com/user-attachments/assets/c911bd5b-41eb-4882-a9c6-db4e824c5de9)
@@ -174,5 +170,30 @@ Et vous devriez avoir une confirmation avec un **TASK OK** comme cela:
 
 ![image](https://github.com/user-attachments/assets/8280c02d-e9e4-4618-b034-b5a397ca4250)
 
+Vous pouvez maintenant ajouter sur un nouveau réseau à la machine 1 dans l'interface **Network** et y associer le **lan** comme ceci:
+
+![image](https://github.com/user-attachments/assets/9f2f9769-3c8b-4a99-b77d-5a1ec24283f2)
+
 ## Etape 8
-Maintenant que votre machine 1 se trouve 
+Maintenant que votre machine 1 se trouve sur l'autre hyperviseur, vous allez devoir faire des modification sur le machine 3 qui je vous rappelle servait de routeur entre notre machine 1 et 2. Nous allons faire exactement comme pour la machine 1 c'est-à-dire supprimer le network **vmbr 1** pour le remplacer par le network **lan** vous devriez avoir un résultat comme cela:
+
+![image](https://github.com/user-attachments/assets/0124d597-cb7f-43d6-871b-aa73febee76d)
+
+## Etape 9
+Validation de notre connexion entre nos machines.
+ 
+### Validation machine 1
+Nous allons maintenant depuis la machine 1 essayer de ping **Internet** via `8.8.8.8` et la machine 2 via `172.16.2.2`. Vous devriez avoir quelque chose comme cela : 
+![image](https://github.com/user-attachments/assets/d81b9898-1899-4d35-ac29-ea1cd2ac376c)
+
+### Validation machine 2
+Nous allons maintenant depuis la machine 1 essayer de ping **Internet** via `8.8.8.8` et la machine 1 via `172.16.1.1`. Vous devriez avoir quelque chose
+![image](https://github.com/user-attachments/assets/c1170eac-7ff2-4389-82fc-1009126e8e6d)
+
+## Possible solution en cas de problème
+
+Nous devons maintenant faire une autre modification pour la machine 3, pour cela connectez-vous dessus via la console (en mode SPICE) et modifier le fichier `/etc/nftables.conf` grâce à la commande `nano /etc/nftables.conf` et y ajouter cela : 
+
+![image](https://github.com/user-attachments/assets/6d134188-f95b-4924-a09a-88caa25483f2)
+
+
