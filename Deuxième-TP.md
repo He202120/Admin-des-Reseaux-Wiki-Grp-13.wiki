@@ -148,3 +148,11 @@ Il nous faut configurez le cluster pour utiliser le réseau migration lorsqu’i
 
 ## Etape 6
 Vous allez devoir configurer le SAN pour centraliser et sécuriser le stockage des données tout en garantissant des performances élevées. Ce réseau dédié permettra à vos serveurs de partager des ressources de stockage de manière efficace, assurant une meilleure continuité de service et une grande flexibilité dans votre environnement virtualisé Proxmox VE. Voici un tutoriel vous permettant de faire cela [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Configuration-du-SAN)
+
+## Etape 7
+Nous allons maintenant migrer une VM vers l'autre hyperviseur dans notre cas nous allons déplacer la machine. Pour ce faire, cliquez sur la machine 1 puis dirigez-vous  dans **Hardware**.
+
+![image](https://github.com/user-attachments/assets/57cb6c6a-9aae-47c1-aadf-3f56a8e91d64)
+
+Nous allons maintenant supprimer le réseau qui est connecté au vmbr0
+ 
