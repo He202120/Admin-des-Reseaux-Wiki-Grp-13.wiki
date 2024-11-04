@@ -41,4 +41,4 @@ Une fenêtre va alors s'ouvrir et vous devez alors faire ces étapes:
 
 ![image](https://github.com/user-attachments/assets/b422e577-7158-49e4-b1bd-bbf0d536c531)
 
-Vous voila avec un SAN configuré !!!
+Vous pouvez alors cliquer sur Add et vous voila avec un SAN configuré !!!
