@@ -184,11 +184,11 @@ Validation de notre connexion entre nos machines.
  
 ### Validation machine 1
 Nous allons maintenant depuis la machine 1 essayer de ping **Internet** via `8.8.8.8` et la machine 2 via `172.16.2.2`. Vous devriez avoir quelque chose comme cela : 
-![image](https://github.com/user-attachments/assets/d81b9898-1899-4d35-ac29-ea1cd2ac376c)
+![image](https://github.com/user-attachments/assets/72bfbd60-9719-4079-9496-57d071406f1d)
 
 ### Validation machine 2
 Nous allons maintenant depuis la machine 1 essayer de ping **Internet** via `8.8.8.8` et la machine 1 via `172.16.1.1`. Vous devriez avoir quelque chose
-![image](https://github.com/user-attachments/assets/c1170eac-7ff2-4389-82fc-1009126e8e6d)
+![image](https://github.com/user-attachments/assets/3316aa28-c8d3-422f-9c35-4983bc8446b0)
 
 ## Possible solution en cas de problème
 
