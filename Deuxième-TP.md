@@ -1,9 +1,9 @@
 # Création d'un cluster de deux nœuds proxmox
 ## Etape 1
-Pour commencer, on va se diriger sur l'interface proxmox via ce lien ([ici](https://hyp-01.lssystem.be/#v1:0:=qemu%2F4131:4:::::8::)). Une fois connecté sur l'interface dirigé vous sur la nouvelle machine qui vous a été ajoutée (cela doit être:`hyp-stu-GID2`). Maintenant, il vous faut installer un proxmox comme durant le tp1 (voici le lien vers cette étape: [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#%C3%A9tape-1))
+Pour commencer, on va se diriger sur l'interface proxmox via ce lien ([ici](https://hyp-01.lssystem.be/#v1:0:=qemu%2F4131:4:::::8::)). Une fois connecté sur l'interface dirigez-vous sur la nouvelle machine qui vous a été ajoutée (cela doit être:`hyp-stu-GID2`). Maintenant, il vous faut installer un proxmox comme durant le tp1 (voici le lien vers cette étape: [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#%C3%A9tape-1))
 
 ## Etape 2
-UnE fois dessus cliqué sur l'interface console, par la suite vous devez supprimer le contenu du dossier `/etc/apt/sources.list.d/*` à l'aide de la commande `rm /etc/apt/sources.list.d/*`. Dirigez-vous ensuite vers le fichier `/etc/apt/sources.list` et éditez-le avec la commande `nano  /etc/apt/sources.list`. Une fois dedans, il vous faut modifier le fichier par ce ceci:  
+Une fois dessus cliqué sur l'interface console, par la suite vous devez supprimer le contenu du dossier `/etc/apt/sources.list.d/*` à l'aide de la commande `rm /etc/apt/sources.list.d/*`. Dirigez-vous ensuite vers le fichier `/etc/apt/sources.list` et éditez-le avec la commande `nano  /etc/apt/sources.list`. Une fois dedans, il vous faut modifier le fichier par ceci:  
 ```
 deb http://ftp.debian.org/debian bookworm main contrib  
 deb http://ftp.debian.org/debian bookworm-updates main contrib  
@@ -16,13 +16,13 @@ deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription
 deb http://security.debian.org/debian-security bookworm-security main contrib
 ```
   
-**Vous pouvez maintenant répeter cela pour l'autre machine hyperviseur**.
+**Vous pouvez maintenant répéter cela pour l'autre machine hyperviseur**.
 
 ## Etape 3
-Nous allons nous connecter à un bureau distant (via `193.190.65.82:33891` si vous êtes dans un groupe **1X**) et ensuite accéder à l'interface GUI de Proxmox via un navigateur. ou autre option 
-* `193.190.65.82:33892` si vous êtes dans un group **2X** 
-* `193.190.65.82:33893` si vous êtes dans un group **3X** 
-* `193.190.65.82:33894` si vous êtes dans un group **4X** 
+Nous allons nous connecter à un bureau distant (via `193.190.65.82:33891` si vous êtes dans un groupe **1X**) et ensuite accéder à l'interface GUI de Proxmox via un navigateur. ou autre option. 
+* `193.190.65.82:33892` si vous êtes dans un groupe **2X** 
+* `193.190.65.82:33893` si vous êtes dans un groupe **3X** 
+* `193.190.65.82:33894` si vous êtes dans un groupe **4X** 
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
@@ -49,17 +49,17 @@ Ouvrez ensuite un nouvel onglet et connectez-vous à votre autre proxmox via : `
 
 ## Configuration des bridges de l'hyperviseur 1 (hyp-stu-GID)
 
-Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèdait déjà des VMs). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network.
+Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèdait déjà des VMs). Mais avant cela je vous conseille de faire un tableau,  contenant pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que votre tableau est fait vous pouvez vous diriger dans l'interface Network.
 
 ***
 
 ### Bridge san
 
-Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
+Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double-cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
 
 ![image](https://github.com/user-attachments/assets/a6e754b8-66a3-4d56-a363-3241d62779b1)
 
-Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Linux Bridge en cliquant sur Create. Nous allons commencer par créer le Bridge **san** en suivant ces étapes:
+Une fois cela fait vous pouvez confirmer la modification et créez un nouveau Linux Bridge en cliquant sur Create. Nous allons commencer par créer le Bridge **san** en suivant ces étapes:
 * Donnez-lui l’IP 10.250.HYPID.GID 
 * Liez-le avec l’interface physique connectée au réseau ‘san’ 
 * Mettez le MTU à 9000 
@@ -70,7 +70,7 @@ Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Li
 
 ### Bridge migration
 
-Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **migration** en suivant ces étapes:
+Créez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **migration** en suivant ces étapes:
 * Donnez-lui l’IP 10.250.GID.GID
 * Liez-le avec l’interface physique connectée au réseau ‘mig’
 
@@ -79,7 +79,7 @@ Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant cr�
 ***
 
 ### Bridge lan
-Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **lan** en suivant ces étapes:
+Créez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **lan** en suivant ces étapes:
 * Ne lui donnez pas d’IP 
 * Activez les VLANs dessus 
 * Liez-le avec l’interface physique connectée au réseau ‘lan’ 
@@ -93,18 +93,18 @@ NE pas oublier d'appliquer votre configuration en cliquant sur Apply Configurati
 
 ## Configuration des bridges de l'hyperviseur 2 (hyp-stu-1GID)
 
-Nous allons maintenant faire l'hyperviseur 2 (celui qui vient d'être créé). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network:
+Nous allons maintenant faire l'hyperviseur 2 (celui qui vient d'être créé). Mais avant cela je vous conseille de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network:
 
 ***
 
 ### Bridge san
 
-Vous devez maintenant comme pour l'hyp 1 trouver le Network qui va accueillir votre linux bridge san, double cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
+Vous devez maintenant comme pour l'hyp 1 trouver le Network qui va accueillir votre Linux Bridge san, double cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
 
 ![image](https://github.com/user-attachments/assets/a6e754b8-66a3-4d56-a363-3241d62779b1)
 
 
-Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Linux Bridge en cliquant sur Create. Nous allons commencer par créer le Bridge **san** en suivant ces étapes:
+Une fois cela fait vous pouvez confirmer la modification et créez un nouveau Linux Bridge en cliquant sur Create. Nous allons commencer par créer le Bridge **san** en suivant ces étapes:
 * Donnez-lui l’IP 10.250.HYPID.2GID 
 * Liez-le avec l’interface physique connectée au réseau ‘san’ 
 * Mettez le MTU à 9000 
@@ -115,7 +115,7 @@ Une fois cela fait vous pouvez confirmer la modification et créer un nouveau Li
 
 ### Bridge migration
 
-Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **migration** en suivant ces étapes:
+Créez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **migration** en suivant ces étapes:
 * Donnez-lui l’IP 10.250.GID.2GID
 * Liez-le avec l’interface physique connectée au réseau ‘mig’
 
@@ -124,7 +124,7 @@ Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant cr�
 ***
 
 ### Bridge lan
-Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **lan** en suivant ces étapes:
+Créez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant créer le Bridge **lan** en suivant ces étapes:
 * Ne lui donnez pas d’IP 
 * Activez les VLANs dessus 
 * Liez-le avec l’interface physique connectée au réseau ‘lan’ 
@@ -138,11 +138,11 @@ NE pas oublier d'appliquer votre configuration en cliquant sur Apply Configurati
 
 ## Etape 4
 
-Vous allez devoir creer un cluster pour cela je vous conseil de suivre ce tutoriel : [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-d'un-cluster)
+Vous allez devoir créer un cluster pour cela je vous conseille de suivre ce tutoriel : [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-d'un-cluster)
 
 ## Etape 5
 
-Il nous faut configurez le cluster pour utiliser le réseau migration lorsqu’il migre des machines. Pour cela dirigez-vous dans **Datacenter** puis dans **Options** et enfin double cliquez sur **Migration Settings**. Un fenêtre va alors s'ouvrir et vous devez selection le réseau **migration**
+Il nous faut configurez le cluster pour utiliser le réseau migration lorsqu’il migre des machines. Pour cela dirigez-vous dans **Datacenter** puis dans **Options** et enfin double-cliquez sur **Migration Settings**. Une fenêtre va alors s'ouvrir et vous devez sélectionner le réseau **migration**
 
 ![image](https://github.com/user-attachments/assets/dd4012b3-1451-41fc-8b34-c710285863b4)
 
