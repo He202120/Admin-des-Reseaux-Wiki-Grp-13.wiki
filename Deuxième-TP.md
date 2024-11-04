@@ -147,3 +147,4 @@ Il nous faut configurez le cluster pour utiliser le réseau migration lorsqu’i
 ![image](https://github.com/user-attachments/assets/dd4012b3-1451-41fc-8b34-c710285863b4)
 
 ## Etape 6
+Vous allez devoir configurer le SAN pour centraliser et sécuriser le stockage des données tout en garantissant des performances élevées. Ce réseau dédié permettra à vos serveurs de partager des ressources de stockage de manière efficace, assurant une meilleure continuité de service et une grande flexibilité dans votre environnement virtualisé Proxmox VE. Voici un tutoriel vous permettant de faire cela [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Configuration-du-SAN)
