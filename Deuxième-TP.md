@@ -86,9 +86,16 @@ Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant cr�
 
 ![image](https://github.com/user-attachments/assets/f33cee58-906c-45e3-a234-065e993ea2a1)
 
+### Attention
+NE pas oublier d'appliquer votre configuration en cliquant sur Apply Configuration:
+
+![image](https://github.com/user-attachments/assets/03b0fbf4-3c5c-4681-9f7a-42827acca536)
+
 ## Configuration des bridges de l'hyperviseur 2 (hyp-stu-1GID)
 
 Nous allons maintenant faire l'hyperviseur 2 (celui qui vient d'être créé). Mais avant cela je vous conseil de faire un tableau  contenant, pour chaque interface réseau : son adresse MAC, sa dénomination sous Linux (depuis la CLI), et le Bridge Linux auquel il est associé (depuis Proxmox) pour ce faire vous pouvez suivre ce lien ([ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Infrastructure)). Maintenant que vous tableau est fait vous pouvez vous diriger dans l'interface Network:
+
+***
 
 ### Bridge san
 
@@ -123,3 +130,9 @@ Creez un nouveau Linux Bridge en cliquant sur Create. Nous allons maintenant cr�
 * Liez-le avec l’interface physique connectée au réseau ‘lan’ 
 
 ![image](https://github.com/user-attachments/assets/2f1c7748-828f-468a-b5ea-e3e5f89116f3)
+
+### Attention
+NE pas oublier d'appliquer votre configuration en cliquant sur Apply Configuration:
+
+![image](https://github.com/user-attachments/assets/15202c83-1045-4591-a7a1-fa2b89fcfc79)
+
