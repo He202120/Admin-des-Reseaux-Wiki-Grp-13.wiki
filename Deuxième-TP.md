@@ -158,3 +158,21 @@ Nous allons maintenant supprimer le réseau qui est connecté au vmbr1, il devra
 
 ![image](https://github.com/user-attachments/assets/90764395-a0c9-4efd-b78c-280c869fcf01)
 
+Vous pouvez ensuite ajouter un nouveau réseau et y associer le **lan** comme ceci:
+
+![image](https://github.com/user-attachments/assets/9f2f9769-3c8b-4a99-b77d-5a1ec24283f2)
+
+Tant que nous sommes dans le menu Hardware, nous devons modifier **CD/DVD Drive** et selectionné **Do not use any media** comme ceci:
+
+![image](https://github.com/user-attachments/assets/c911bd5b-41eb-4882-a9c6-db4e824c5de9)
+
+Vous pouvez maintenant cliquer droit sur la machine 1 et cliquer sur **Migrate**, vous allez avoir une fenêtre qui va apparaitre normalement les paramètres de bases seront correct mais vérifiez toujours si le **Target node** correspond à l'hyperviseur sur lequel vous voulez envoyer la VM. Comme ceci:
+
+![image](https://github.com/user-attachments/assets/ca79a359-0d60-4968-a787-e47b786e9499)
+
+Et vous devriez avoir une confirmation avec un **TASK OK** comme cela:
+
+![image](https://github.com/user-attachments/assets/8280c02d-e9e4-4618-b034-b5a397ca4250)
+
+## Etape 8
+Maintenant que votre machine 1 se trouve 
