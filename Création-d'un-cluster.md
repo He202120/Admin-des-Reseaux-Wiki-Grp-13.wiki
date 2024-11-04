@@ -29,6 +29,6 @@ Vous allez arriver sur cette fenêtre ci-jointe, vous devez alors copier le code
 
 ![image](https://github.com/user-attachments/assets/b5d01e1a-6a40-4014-8732-33415ceece0a)
 
-## Etape Supplémentair en cas de problème
+## Etape Supplémentaire en cas de problème
 
 Il peut parfois arriver parfois qu'après avoir appuis sur **Join** vous allez recevoir un message d'erreur pour corriger cela il vous faudra redemarrer vos deux hyperviseur. Cela devrai à présent fonctionner si vous essayez de joindre le cluster.
