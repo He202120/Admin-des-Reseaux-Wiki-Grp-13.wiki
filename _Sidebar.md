@@ -7,7 +7,7 @@
 
 - [Configuration d'un hyperviseur et création d'un réseau de VMs (tp1)](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP)  
 - [Configuration d'un cluster de deux nœuds proxmox (tp2)](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Deuxi%C3%A8me-TP)
-- [Création d'un Active Directory](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-d'un-Active-Directory-(-tp3))
+- [Création d'un Active Directory (tp3)](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-d'un-Active-Directory)
 
 ## Documentation utiles à la configuration
 
