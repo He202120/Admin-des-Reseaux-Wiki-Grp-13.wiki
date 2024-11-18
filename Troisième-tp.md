@@ -54,3 +54,13 @@ Pour créer les machines virtuelles Windows Server 2022, nous aurons besoin de t
 1. L'image de Windows Server 2022 : https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US.
 2. L'image virtio contenant les drivers nécessaires pour Windows : https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso.  
 
+---
+Une fenêtre va s'ouvrir où vous pouvez renseigner l'url d'installation de votre ISO, vous pouvez ensuite appuyer sur "Query Url" ce qui va compléter automatiquement les autres informations. Appuyez ensuite sur "Download".
+
+![image](https://github.com/user-attachments/assets/99ac443a-c9e4-4ba7-9d60-ec329323c0c4)
+
+Faites cela pour les deux liens ci-dessus.
+
+## Etape 3
+Nous devons maintenant créer notre VM (machine virtuel) qui va nous servir de Windows server. Dirigez-vous vers cette procédure pour réaliser cela : 
+
