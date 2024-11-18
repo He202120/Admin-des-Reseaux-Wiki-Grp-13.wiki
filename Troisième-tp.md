@@ -22,10 +22,16 @@ Une fenêtre va alors s'ouvrir pour vous demander de confirmer la suppression, p
 ## Etape 2
 Nous allons remplacer le ZFS en créant deux espaces de stockage de type Directory.
 
-Le premier sera créé sur notre hyperviseur "hyp-stu-131". Pour cela, nous accédons à l'onglet "Disks", puis au sous-onglet "Directory". Nous cliquons sur le bouton "Create: Directory", puis sélectionnez le premier disque disponible comme emplacement de stockage.
+Le premier sera créé sur notre hyperviseur "hyp-stu-131". Pour cela, nous accédons à l'onglet "Disks", puis au sous-onglet "Directory". Nous cliquons sur le bouton "Create: Directory", puis sélectionnez le premier disque disponible comme emplacement de stockage et n'oubliez pas de le nommer.
 
 <details>
   <summary>➤ Cliquez ici pour afficher l'image</summary>
   
-  ![image](https://github.com/user-attachments/assets/6c02af8d-1bec-4485-9f6c-68d33f036761)
+  ![image](https://github.com/user-attachments/assets/2cdd0017-ebb9-4060-ae83-27b6629685fa)
 </details>
+
+---
+
+Le deuxième cluster va être directement créé sur le "Datacenter" puis dirigez-vous dans "Storage et cliquez sur le bouton "Add", selectionnez ensuite "Directory".
+
+![image](https://github.com/user-attachments/assets/a3b704a0-f76a-4b6a-a087-42ac09d4bb90)
