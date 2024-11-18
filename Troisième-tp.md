@@ -72,4 +72,18 @@ Une fois que vous vous êtes log in à votre machine, patientez un petit peu et 
 
 ![image](https://github.com/user-attachments/assets/5fea0fb9-847d-46b0-ab75-1098e69f8c56)
 
-Nous reviendrons vers le menu local plus tard car d'abord nous devons paramètrer notre connexion à internet. 
+Nous reviendrons vers le menu local plus tard car d'abord nous devons paramètrer notre connexion à internet. Pour ce faire dirigez-vous dans l'explorateur de fichier et dans disque `D:/` et lancer le programme `virtio-win-gt-x64` Voici un tuto rapide pour initialisation du programme.
+
+![image](https://github.com/user-attachments/assets/dc8c85b6-0098-4f8c-b080-9d4c95756a11)
+
+<details>
+  <summary>➤ Cliquez ici pour afficher le tuto d'installation</summary>
+  
+  
+![image](https://github.com/user-attachments/assets/a25c7012-e065-4f0f-91c2-fa11b1d2278f)
+![image](https://github.com/user-attachments/assets/1aaf3495-4fc0-4fe9-96e9-0c9ffefd146c)
+![image](https://github.com/user-attachments/assets/98a7d208-6678-423b-8868-db7a89d52967)
+![image](https://github.com/user-attachments/assets/2905d34f-effd-4298-b82f-ce49ca9b80c9)
+![image](https://github.com/user-attachments/assets/b5e8fed5-c0dc-4d1d-989d-65a1e75f2eae)
+
+</details>
