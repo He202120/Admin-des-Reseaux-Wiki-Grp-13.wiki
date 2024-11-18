@@ -43,6 +43,7 @@
 ## CPU
 - Conservez les **paramètres par défaut**.    
 
+![image](https://github.com/user-attachments/assets/62eed4fb-5fc9-4e7c-8133-01c5c43f7b8d)  
 
 
 ---
@@ -51,12 +52,15 @@
 - Conservez les **paramètres par défaut**.  
 
   
+![image](https://github.com/user-attachments/assets/a4d4979a-573d-463b-8894-e09f9b324d38)  
 
 
 ---
 
 ## Réseau
 - Sélectionnez le **Bridge** auquel connecter la machine virtuelle.  
+
+![image](https://github.com/user-attachments/assets/dadb0cdf-6d46-4502-af31-6621a6537da5)   
 
 
 ---
