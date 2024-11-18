@@ -32,6 +32,8 @@ Le premier sera créé sur notre hyperviseur "hyp-stu-131". Pour cela, nous acc�
 
 ---
 
-Le deuxième cluster va être directement créé sur le "Datacenter" puis dirigez-vous dans "Storage et cliquez sur le bouton "Add", selectionnez ensuite "Directory".
+Le deuxième cluster va être directement créé sur le "Datacenter" puis dirigez-vous dans "Storage et cliquez sur le bouton "Add", selectionnez ensuite "Directory".  
+
+Nous allons dans un premier temps, selectionner dans "Node" l'hyperviseur où nous allons installer notre windows server afin qu'il puisse accéder à cet espace de stockage et choisissez "ISO image" pour le "Content" car cet espace servira à stocker les images ISO des machines virtuelles. N'oubliez pas de le nommer. Vous pouvez ensuite appuyer sur "Add"
 
 ![image](https://github.com/user-attachments/assets/a3b704a0-f76a-4b6a-a087-42ac09d4bb90)
