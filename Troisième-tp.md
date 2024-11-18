@@ -66,3 +66,10 @@ Nous devons maintenant créer notre VM (machine virtuel) qui va nous servir de W
 
 ## Etape 4
 Maintenant que notre VM est installe, Lancez-la et suivez cette procédure pour réaliser la configuration de votre "Windows Server" : [Procédure d'installation de notre Windows Server](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Installation-de-Windows-Server)
+
+## Etape 5
+Une fois que vous vous êtes log in à votre machine, patientez un petit peu et une fenêtre va s'ouvrir avec le logiciel Server Manager. Vous pouvez ensuite vous diriger vers le menu à droite dans "Local Server". Cela doit ressembler à quelque chose comme ça : 
+
+![image](https://github.com/user-attachments/assets/5fea0fb9-847d-46b0-ab75-1098e69f8c56)
+
+Nous reviendrons vers le menu local plus tard car d'abord nous devons paramètrer notre connexion à internet. 
