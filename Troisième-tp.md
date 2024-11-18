@@ -7,4 +7,25 @@ Nous allons commencer par supprimer l'espace de stockage ZFS précédemment cré
 
 Nous devons aller sur l'un de nos hyperviseur, et selectionner ZFS puis cliquez sur notre disque et appuyez sur "More" en haut à droite. Appuyez sur "Destroy" pour supprimer ce disque.  
 
-![image](https://github.com/user-attachments/assets/1614107a-48ad-4148-922b-b6d705647481)
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+  ![image](https://github.com/user-attachments/assets/1614107a-48ad-4148-922b-b6d705647481)
+</details>
+
+---
+
+Une fenêtre va alors s'ouvrir pour vous demander de confirmer la suppression, pour se faire insérez le nom de votre volume et appuyez sur le bouton "Remove".  
+
+![image](https://github.com/user-attachments/assets/58d6a9c8-dc11-4e85-8794-1549ca2cc493)
+
+## Etape 2
+Nous allons remplacer le ZFS en créant deux espaces de stockage de type Directory.
+
+Le premier sera créé sur notre hyperviseur "hyp-stu-131". Pour cela, nous accédons à l'onglet "Disks", puis au sous-onglet "Directory". Nous cliquons sur le bouton "Create: Directory", puis sélectionnez le premier disque disponible comme emplacement de stockage.
+
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+  ![image](https://github.com/user-attachments/assets/6c02af8d-1bec-4485-9f6c-68d33f036761)
+</details>
