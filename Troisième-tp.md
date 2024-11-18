@@ -95,3 +95,15 @@ Nous devons maintenant attribuer une adresse ip à notre machine, pour ce faire 
 Appuyez ensuite avec un click droit sur **Ethernet** et selectionnez **Status** comme ceci :  
 ![image](https://github.com/user-attachments/assets/bb06d29c-e2ec-4f77-b943-d2acd1ef8f33)
   
+Cliquez ensuite sur **Properties** comme ceci :  
+
+![image](https://github.com/user-attachments/assets/9637288e-7a66-4c0a-b85a-0fc4096a2d50)  
+
+Selectionnez ensuite **Internet Protocole Version 4** et cliquez sur **properties**
+
+![image](https://github.com/user-attachments/assets/43c98a7a-42f7-4e44-a986-7cee7a1000a9)
+
+Remplissez ensuite avec vos adresse ip  
+
+![image](https://github.com/user-attachments/assets/845d15c1-5965-4f2c-9c02-2e3f848c7e09)
+
