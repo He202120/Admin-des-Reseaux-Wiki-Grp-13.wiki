@@ -8,7 +8,7 @@ Nous pouvons ensuite cliquer sur le bouton "Install now".
 ![image](https://github.com/user-attachments/assets/75679e10-46df-44e8-8773-5af7cabae2ee)
 
 ## Etape 2
-Nous allons maintenant choisir la version de notre windows server, dans notre cas vous allez choisir la version standart avec un desktop en interface graphique.
+Nous allons maintenant choisir la version de notre windows server, dans notre cas vous allez choisir la version standart avec un desktop en interface graphique.  
 ![image](https://github.com/user-attachments/assets/61d37b76-90cd-4dcd-8aff-c97089c99af5)  
   
 Vous pouvez maitenant accepter les termes du contrat et appuyer sur le bouton "Next".  
