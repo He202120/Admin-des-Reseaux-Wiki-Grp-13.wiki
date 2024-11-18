@@ -107,4 +107,13 @@ Remplissez ensuite avec vos adresse ip
 
 ![image](https://github.com/user-attachments/assets/775e728a-e6a0-4178-95ee-07126bab2fea)
 
+---
+
+Revenons maintenant à notre menu de base pour configurer les chose suivantes:  
+
+![image](https://github.com/user-attachments/assets/a6ed6f94-c95d-4f25-9975-0e5b0b4d64c1)
+![image](https://github.com/user-attachments/assets/8c2d4de1-bd97-4356-b91b-783f1c58ccaf)
+
+
+
 
