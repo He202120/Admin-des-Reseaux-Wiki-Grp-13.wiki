@@ -15,7 +15,7 @@ Vous pouvez maitenant accepter les termes du contrat et appuyer sur le bouton "N
 ![image](https://github.com/user-attachments/assets/541dacce-99c9-4c25-916f-d43346197f05)
 
 ## Etape 3
-Nous allons maintenant choisir le type d'installation, nous voulons la "Custom" pour pouvoir installer uniqument l'OS
+Nous allons maintenant choisir le type d'installation, nous voulons la "Custom" pour pouvoir installer uniqument l'OS.
 ![image](https://github.com/user-attachments/assets/8122f445-1c66-4287-83c0-00282a9645b1)  
 
 ## Etape 4
@@ -28,12 +28,14 @@ Nous pouvons maintenant appuyer sur "Browse"
 Une fenêtre va s'ouvrir avec l'arborescence de vos fichiers, dirigez-vous dans `D:/amd64/` et selectionnez le fichier `2k22`. Vous pouvez ensuite cliquer sur "OK".  
 ![image](https://github.com/user-attachments/assets/f1424b6c-2d5d-4975-b924-052e4527ad95)  
 
-Nous allons maitenant selectionner le driver que nous avons choisi et appuyer sur "Next"  
+Nous allons maitenant selectionner le driver que nous avons choisi et appuyer sur "Next".  
 ![image](https://github.com/user-attachments/assets/2121c575-1ff6-488e-b94f-ae048589eadb)  
   
-Nous devons maintenant choisir le driver où nous voulons installer notre OS, pour se faire selectionnez le seul driver disponible et appuyez sur "Next"  
+Nous devons maintenant choisir le driver où nous voulons installer notre OS, pour se faire selectionnez le seul driver disponible et appuyez sur "Next".  
 ![image](https://github.com/user-attachments/assets/50a86f91-0708-496a-b994-f8a82d1ca74b)  
 
+## Etape 5
+Nous allons maintenant choisir un mot de passe pour notre server windows.
 ![image](https://github.com/user-attachments/assets/9bb3d3df-385f-4034-a38f-4a4ae9a875d3)  
 
 
