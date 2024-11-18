@@ -87,3 +87,11 @@ Nous reviendrons vers le menu local plus tard car d'abord nous devons paramètre
 ![image](https://github.com/user-attachments/assets/b5e8fed5-c0dc-4d1d-989d-65a1e75f2eae)
 
 </details>
+
+## Etape 6
+Nous devons maintenant attribuer une adresse ip à notre machine, pour ce faire dirigez-vous dans le **Controle Panel** > **Network et Internet** > **Network and sharing center** et cliquez sur **Change adapter settings** ici :  
+![image](https://github.com/user-attachments/assets/871d67c4-e509-4634-b1e3-71fafe270c0a)
+
+Appuyez ensuite avec un click droit sur **Ethernet** et selectionnez **Status** comme ceci :  
+![image](https://github.com/user-attachments/assets/bb06d29c-e2ec-4f77-b943-d2acd1ef8f33)
+  
