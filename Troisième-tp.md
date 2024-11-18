@@ -105,5 +105,6 @@ Selectionnez ensuite **Internet Protocole Version 4** et cliquez sur **propertie
 
 Remplissez ensuite avec vos adresse ip  
 
-![image](https://github.com/user-attachments/assets/845d15c1-5965-4f2c-9c02-2e3f848c7e09)
+![image](https://github.com/user-attachments/assets/775e728a-e6a0-4178-95ee-07126bab2fea)
+
 
