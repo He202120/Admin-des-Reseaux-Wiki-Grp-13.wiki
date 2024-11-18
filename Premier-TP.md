@@ -74,7 +74,7 @@ Nous allons ensuite télécharger une image ISO de Debian (Linux) qui nous servi
 Voir lien suivant : [Documentation d'installation d'un ISO](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-et-param%C3%A8trage-d'un-ISO-(debian))
 
 ## Étape 7  
-Nous allons ensuite créer les 3 VMs qui nous serviront pour le TP, sachant que l'objectif est que la VM100 communique avec la VM101 via la VM102. Voici la configuration de notre première VM : [Documentation création et paramètre d'une VM](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-d'un-VM-dans-proxmox)
+Nous allons ensuite créer les 3 VMs qui nous serviront pour le TP, sachant que l'objectif est que la VM100 communique avec la VM101 via la VM102. Voici la configuration de notre première VM : [Documentation création et paramètre d'une VM](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Cr%C3%A9ation-d'un-VM-(Debian)-dans-proxmox)
 
 ## Étape 8  
 Pour les **Linux bridges** qui nous serviront de ponts de communication entre les VMs, la VM102 doit être connectée aux deux bridges pour pouvoir servir de routeur entre la VM100 et la VM101. Pour ajouter un réseau une fois la VM créée, allez dans la partie **Hardware** et ajoutez un **Network Device**.
