@@ -65,4 +65,4 @@ Faites cela pour les deux liens ci-dessus.
 Nous devons maintenant créer notre VM (machine virtuel) qui va nous servir de Windows server. Dirigez-vous vers cette procédure pour réaliser cela : 
 
 ## Etape 4
-Maintenant que notre VM est installe, Lancez-la et suivez cette procédure pour réaliser la configuration de votre "Windows Server" : 
+Maintenant que notre VM est installe, Lancez-la et suivez cette procédure pour réaliser la configuration de votre "Windows Server" : [Procédure d'installation de notre Windows Server](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Installation-de-Windows-Server)
