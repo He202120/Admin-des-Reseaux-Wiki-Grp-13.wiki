@@ -40,3 +40,17 @@ Nous allons dans un premier temps, selectionner dans "Node" l'hyperviseur où no
 
 ### Remarque 
 Vous pouvez selectionner nos 2 hyperviseur lors du choix du "Node" pour que les deux hyp aient accès à l'espace de stockage.
+
+## Etape 2
+Nous allons ensuite télécharger une ISO **Windows Server** ainsi que son **virtio**. Pour cela, dirigez-vous dans le disque que nous venons de creer sous notre hyperviseur. Dans l'onglet "ISO Images", nous cliquons sur le bouton "Download from URL".
+
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+  ![image](https://github.com/user-attachments/assets/7ca07b05-2903-44a6-a26d-1bc5a6c9d632)
+</details>
+
+Pour créer les machines virtuelles Windows Server 2022, nous aurons besoin de télécharger deux ISO :
+1. L'image de Windows Server 2022 : https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US.
+2. L'image virtio contenant les drivers nécessaires pour Windows : https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso.  
+
