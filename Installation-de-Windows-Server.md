@@ -1,3 +1,7 @@
+# Démarche à Suivre
+     
+1- Configuration du langage et du clavier   
+ 
 ![image](https://github.com/user-attachments/assets/728c6d38-efbc-4fed-aee7-614b38a6145d) 
 
 ![image](https://github.com/user-attachments/assets/75679e10-46df-44e8-8773-5af7cabae2ee)
