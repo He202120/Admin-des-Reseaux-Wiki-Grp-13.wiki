@@ -2,5 +2,5 @@
 
 ## Contributeurs :
      
-**CHARLIER Martin**     
-**Zanmo Kenfack Wilfried**
+* **CHARLIER Martin**     
+* **Zanmo Kenfack Wilfried**
