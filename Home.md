@@ -2,5 +2,5 @@
 
 ## Contributeurs :
      
-* **CHARLIER Martin**     
-* **Zanmo Kenfack Wilfried**
+* **CHARLIER Martin**  (pseudo : He202120)    
+* **Zanmo Kenfack Wilfried** (pseudo :  zawil-10)
