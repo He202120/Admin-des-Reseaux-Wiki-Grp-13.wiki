@@ -1,5 +1,8 @@
 # Manuel pour réaliser le premier TP sans encombre
 
+## Avant propos
+Dans le cadre de ce laboratoir, nous allons voir l'outil Proxmox Virtual Environment qui est une plateforme de virtualisation qui permet de créer, gérer et superviser facilement des machines virtuelles et des conteneurs. Elle offre une interface conviviale pour simplifier la gestion des ressources et des tâches liées à la virtualisation.
+
 ## Étape 1  
 Dans le menu de navigation à gauche, appelé **Server View**, on peut voir le centre de données principal nommé **Datacenter**, qui regroupe plusieurs nœuds, aussi appelés serveurs physiques ou hyperviseurs. Parmi eux, on trouve les hyperviseurs **hyp-01**, **hyp-02**, **hyp-03**, et **hyp-04**. Actuellement, la machine virtuelle **4131**, déployée sur le nœud **hyp-stu-131** et associée à un étudiant, est sélectionnée. Cela signifie que l'étudiant travaille spécifiquement sur cette VM, hébergée sur l'hyperviseur **hyp-01**. Pour accéder à cette interface de gestion, l'étudiant s'est connecté via l'URL de Proxmox, visible dans la barre d'adresse en haut du navigateur.
 
