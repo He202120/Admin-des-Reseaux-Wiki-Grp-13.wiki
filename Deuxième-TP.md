@@ -60,7 +60,7 @@ Nous allons d'abord commencer par l'hyperviseur de votre tp1 (celui qui possèda
 
 ### Bridge san
 
-Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double-cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000:
+Vous devez maintenant trouver le Network qui va accueillir votre linux bridge san, double-cliquez dessus pour l'éditer. Vous devez vous retrouver sur une interface comme l'image qui suit et vous devez maintenant augmenter le MTU à 9000 (Explication en fin de document):
 
 ![image](https://github.com/user-attachments/assets/a6e754b8-66a3-4d56-a363-3241d62779b1)
 
