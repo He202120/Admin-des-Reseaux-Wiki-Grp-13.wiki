@@ -1,4 +1,8 @@
 # Création d'un cluster de deux nœuds proxmox
+## Avant propos
+Dans ce laboratoire, nous explorerons notamment le clustering et la gestion des SAN. Le clustering au niveau des serveurs consiste à diviser les machines d'une même entité en plusieurs groupes distincts. Chaque groupe peut ainsi être administré séparément, avec des autorisations et des accès propres. Pour cela, nous installerons un nouvel hyperviseur Proxmox. Afin de valider son bon fonctionnement, nous procéderons à la migration d'une machine virtuelle (VM1) utilisée lors du laboratoire précédent vers ce nouvel hyperviseur. Ensuite, nous établirons un réseau local entre les deux hyperviseurs pour permettre un accès mutuel aux ressources disponibles sur chacun d’eux.
+
+Un réseau de stockage SAN (Storage Area Network) est un réseau dédié conçu pour centraliser et partager les ressources de stockage. Une fois le nouvel hyperviseur configuré, nous mettrons en place un SAN entre les deux hyperviseurs, ce qui permettra d'optimiser la gestion des ressources tout en réalisant des économies.
 ## Etape 1
 Pour commencer, on va se diriger sur l'interface proxmox via ce lien ([ici](https://hyp-01.lssystem.be/#v1:0:=qemu%2F4131:4:::::8::)). Une fois connecté sur l'interface dirigez-vous sur la nouvelle machine qui vous a été ajoutée (cela doit être:`hyp-stu-GID2`). Maintenant, il vous faut installer un proxmox comme durant le tp1 (voici le lien vers cette étape: [ici](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Premier-TP#%C3%A9tape-1))
 
