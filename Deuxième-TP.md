@@ -201,4 +201,12 @@ Nous devons maintenant faire une autre modification pour la machine 3, pour cela
 
 ![image](https://github.com/user-attachments/assets/6d134188-f95b-4924-a09a-88caa25483f2)
 
+## Pourquoi le MTU à 9000 ?
 
+1. Amélioration des performances : En augmentant la taille du MTU, chaque paquet peut transporter plus de données, ce qui réduit le nombre total de paquets nécessaires pour un transfert. Cela diminue la charge de traitement sur les équipements réseau, comme les switches et les serveurs, et améliore les performances, notamment lors de gros transferts de données.
+
+2. Réduction de la latence : Avec moins de paquets à gérer, les équipements réseau passent moins de temps à les traiter, ce qui réduit la latence globale. Cela est particulièrement crucial dans les environnements SAN, où des temps de réponse rapides sont essentiels pour des lectures et écritures efficaces.
+
+3. Meilleure utilisation de la bande passante : Les Jumbo Frames (paquets plus grands) permettent d’envoyer plus de données à chaque transfert, optimisant ainsi la bande passante disponible. Cela est particulièrement utile dans un SAN, où le volume de données échangé est souvent élevé.
+
+Conclusion, passer à un MTU de 9000 contribue à améliorer la rapidité et l’efficacité des échanges dans un environnement de stockage.
