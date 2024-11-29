@@ -1,4 +1,5 @@
 # Création d'un cluster de deux nœuds proxmox
+Labo réalisé par Charlier Martin, Zanmo Wilfried.
 ## Avant propos
 Dans ce laboratoire, nous explorerons notamment le clustering et la gestion des SAN. Le clustering au niveau des serveurs consiste à diviser les machines d'une même entité en plusieurs groupes distincts. Chaque groupe peut ainsi être administré séparément, avec des autorisations et des accès propres. Pour cela, nous installerons un nouvel hyperviseur Proxmox. Afin de valider son bon fonctionnement, nous procéderons à la migration d'une machine virtuelle (VM1) utilisée lors du laboratoire précédent vers ce nouvel hyperviseur. Ensuite, nous établirons un réseau local entre les deux hyperviseurs pour permettre un accès mutuel aux ressources disponibles sur chacun d’eux.
 
