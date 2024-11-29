@@ -1,5 +1,5 @@
 # Création d'un Active Directory
-## Explication
+## Avant propos
 Active Directory (abrégé AD) est une base de données centralisée qui regroupe les informations relatives aux utilisateurs et aux ressources d'un réseau Windows, telles que les ordinateurs, les partages et les imprimantes. Élément central de l’infrastructure réseau Windows, il facilite la gestion des accès aux ressources (sécurité) et leur localisation.
 
 ## Etape 1
@@ -114,6 +114,6 @@ Revenons maintenant à notre menu de base pour configurer les chose suivantes:
 ![image](https://github.com/user-attachments/assets/a6ed6f94-c95d-4f25-9975-0e5b0b4d64c1)
 ![image](https://github.com/user-attachments/assets/8c2d4de1-bd97-4356-b91b-783f1c58ccaf)
 
-
+## Références
 
 
