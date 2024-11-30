@@ -31,6 +31,13 @@ Une fenêtre va alors s'ouvrir pour vous demander de confirmer la suppression, p
 
 ![image](https://github.com/user-attachments/assets/58d6a9c8-dc11-4e85-8794-1549ca2cc493)
 
+Comme pour le ZFS de votre Datacenter, il faudra aussi le supprimer au niveau de vos hyperviseur. Vous pouvez donc refaire la même manipulation qu'au-dessus mais sur **hyp-stu-GID** voici un screenshot pour vous aider.
+<details>
+  <summary>➤ Cliquez ici pour afficher l'image</summary>
+  
+  ![image](https://github.com/user-attachments/assets/dd3d3b10-e59e-495b-a3bb-64f1aaef0651)
+</details>
+
 ## Etape 2
 Nous allons remplacer le ZFS en créant deux espaces de stockage de type Directory.
 
