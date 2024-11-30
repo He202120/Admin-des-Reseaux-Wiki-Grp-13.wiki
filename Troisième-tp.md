@@ -1,7 +1,18 @@
 # Création d'un Active Director
 Labo réalisé par Charlier Martin et Zanmo Wilfried
 ## Avant propos
-Active Directory (abrégé AD) est une base de données centralisée qui regroupe les informations relatives aux utilisateurs et aux ressources d'un réseau Windows, telles que les ordinateurs, les partages et les imprimantes. Élément central de l’infrastructure réseau Windows, il facilite la gestion des accès aux ressources (sécurité) et leur localisation.
+Active Directory (abrégé AD) est une base de données centralisée qui regroupe les informations relatives aux utilisateurs et aux ressources d'un réseau Windows, telles que les ordinateurs, les partages et les imprimantes. Élément central de l’infrastructure réseau Windows, il facilite la gestion des accès aux ressources (sécurité) et leur localisation.  
+
+Dans le cadre de ce laboratoire, nous allons créer 2 VMs:
+* Une VM qui nous servira de Windows Server
+* Une VM qui nous servira de client (Windows)
+
+La Machine Windows Server accueillera:
+*  Active Directory
+* Domain Service
+* DNS
+* DHCP
+* File Sharing
 
 ## Etape 1
 Nous allons commencer par supprimer l'espace de stockage ZFS précédemment créé sur les disques locaux de nos deux hyperviseurs. Celui-ci sera remplacé par un nouvel espace de stockage de type Directory, conçu pour accueillir les fichiers ISO des machines virtuelles Windows Server 2022, qui sont particulièrement volumineux.  
