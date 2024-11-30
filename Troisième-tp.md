@@ -152,7 +152,10 @@ Voici un aperçu de l'affichage des commande:
 Je cherchais ensuite pour afficher les logs sur mon proxmox pour ma VM, je me suis souvenu que les logs sont souvent stockés dans `/var/log/syslog` mais ce n'était pas le cas pour ici. Je me suis alors rendu dans le dossier log avec `cd /var/log` et là j'ai pu voir un fichier **README** dont vous pouvez voir le contenu juste en-dessous, apparemment proxmox utilise une commande appelée `journalctl` qui va vous affiché tout les logs de votre hyperviseur. Il existe des raccourcis comme `journalctl -b -1` où l'option -b signifie boot et -1 signifie le dernier boot qu'il y eu (vous pouvez rajouter l'option 
 -e qui permet d'aller directement à la fin. On peut aussi utilisé `journalctl --since "date"` qui permet d'aller voir les logs à la date renseigné.  
 
-Bref, ces commandes peuvent être très utiles et mon permis d'en apprendre plus sur ma configuration. Pour résoudre le problème `io-error` je vous conseille de stop
+Dans mon journal de log, au moment où l'erreur se produit j'ai pu remarquer cette erreur `VM 100 qmp command failed - VM 100 qmp command 'guest-ping' failed - got timeout`. Après quelque recherche j'ai pu lire que cette erreur arrivait lorsque l'hyperviseur ne parvenait pas à communiquer avec la VM via QMP (QEMU), souvent lié à une surcharge du stockage. Et en effet, j'ai fait l'erreur de créer un deuxième stockage 'Directory'. Après l'avoir supprimé la VM n'a plus jamais eu de problème.
+
+![image](https://github.com/user-attachments/assets/2f3c78dd-79a2-4a27-b783-9fc1fa29d828)
+
 
 
 
