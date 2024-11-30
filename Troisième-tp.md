@@ -114,6 +114,40 @@ Revenons maintenant à notre menu de base pour configurer les chose suivantes:
 ![image](https://github.com/user-attachments/assets/a6ed6f94-c95d-4f25-9975-0e5b0b4d64c1)
 ![image](https://github.com/user-attachments/assets/8c2d4de1-bd97-4356-b91b-783f1c58ccaf)
 
-## Références
+## Aide Supplémentaire
+### Problème avec `io-error`
+Durant le lancement de ma VMs server j'ai eu une erreur `io-error` qui bloquait complètement ma machine. Je voulais donc essayer de la réparé j'ai donc d'abord recherché sur internet et je suis tombé sur ce lien ([ici](https://forum.proxmox.com/threads/getting-io-error-on-vm.123348/)) où j'ai découvert 2 commande que l'on peut faire sur l'hyperviseur où se trouve notre VM. La première est `pveversion -v` qui nous permet de voir la version de notre proxmox et des outils utilisés, la seconde commande est `qm config <VMid>` qui permet d'avoir tout les informations sur la configuration d'une VM en fonction de son id.  
 
+Voici un aperçu de l'affichage des commande: 
+<details>
+  <summary>pour la commande pveversion -v </summary>
+
+![image](https://github.com/user-attachments/assets/13f18119-4ee2-46ba-9cbb-6d8e9957896d)
+</details>
+<details>
+  <summary>pour la commande qm config <VMid> </summary>
+
+![image](https://github.com/user-attachments/assets/aaf2b0a3-262d-45a1-9666-c707d8631b5c)
+</details>
+
+Je cherchais ensuite pour afficher les logs sur mon proxmox pour ma VM, je me suis souvenu que les logs sont souvent stockés dans `/var/log/syslog` mais ce n'était pas le cas pour ici. Je me suis alors rendu dans le dossier log avec `cd /var/log` et là j'ai pu voir un fichier **README** dont vous pouvez voir le contenu juste en-dessous, apparemment proxmox utilise une commande appelée `journalctl` qui va vous affiché tout les logs de votre hyperviseur. Il existe des raccourcis comme `journalctl -b -1` où l'option -b signifie boot et -1 signifie le dernier boot qu'il y eu (vous pouvez rajouter l'option 
+-e qui permet d'aller directement à la fin. On peut aussi utilisé `journalctl --since "date"` qui permet d'aller voir les logs à la date renseigné.  
+
+Bref, ces commandes peuvent être très utiles et mon permis d'en apprendre plus sur ma configuration. Pour résoudre le problème `io-error` je vous conseille de stop
+
+
+
+<details>
+  <summary>Fichier README dans le dossier log </summary>
+
+![image](https://github.com/user-attachments/assets/1ae05d1f-d319-4b2e-9384-c5538a6eae6c)
+</details>
+
+---
+
+## Références
+Site qui parle de io-error
+https://forum.proxmox.com/threads/getting-io-error-on-vm.123348/
+Site qui parle du systeme de log journalctl
+https://forum.proxmox.com/threads/how-to-see-logs-of-vim-in-proxmox-console.139427/
 
