@@ -1,5 +1,5 @@
 # Contexte
- procédure à suivre pour créer une machine virtuelle dans **Proxmox**.
+ procédure à suivre pour créer une machine virtuelle (Windows Server) dans **Proxmox**.
 
 ---
 
