@@ -153,6 +153,23 @@ Voici la liste des instructions:
 
 ![image](https://github.com/user-attachments/assets/b421981e-0026-4199-a518-fa6e36d97389)
 
+Vous pouvez aussi ajouter un domain.
+
+![image](https://github.com/user-attachments/assets/def4b056-61d1-49ba-b3fb-7f5d5bbd2e56)
+
+
+## Etape 8 : Configuration du Domain Server
+
+![image](https://github.com/user-attachments/assets/11bd6662-6970-401b-bb9d-0b8f4a04cce3)
+![image](https://github.com/user-attachments/assets/cfe16685-9a99-40b0-b87c-319c1ead168b)
+![image](https://github.com/user-attachments/assets/52973ed6-c819-4903-9347-35e2a4f6850e)
+![image](https://github.com/user-attachments/assets/82280f81-4fac-4079-bbf5-cadaacab5276)
+![image](https://github.com/user-attachments/assets/78a91705-f57a-440a-8a6b-11f66362f8e6)
+![image](https://github.com/user-attachments/assets/cb72dfcc-53b3-4fea-9808-367cced25fbd)
+![image](https://github.com/user-attachments/assets/e03b2d74-93a3-49c9-b1a6-395c36f374fa)
+![image](https://github.com/user-attachments/assets/d7fef3f8-c7df-4590-851d-a6c54bb4d4ec)
+![image](https://github.com/user-attachments/assets/ff53fec3-e42f-4b3e-97d7-99e33db54df6)
+
 
 ## Aide Supplémentaire
 ### Problème avec `io-error`
