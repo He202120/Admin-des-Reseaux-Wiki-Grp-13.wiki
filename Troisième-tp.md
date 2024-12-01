@@ -169,6 +169,16 @@ Vous pouvez aussi ajouter un domain.
 ![image](https://github.com/user-attachments/assets/e03b2d74-93a3-49c9-b1a6-395c36f374fa)
 ![image](https://github.com/user-attachments/assets/d7fef3f8-c7df-4590-851d-a6c54bb4d4ec)
 ![image](https://github.com/user-attachments/assets/ff53fec3-e42f-4b3e-97d7-99e33db54df6)
+![image](https://github.com/user-attachments/assets/4db919da-0d7b-48dd-b6e1-563a81eaf0ea)
+![image](https://github.com/user-attachments/assets/a479363d-66d5-432d-895e-4e8d07680422)
+![image](https://github.com/user-attachments/assets/8dd9e070-cad2-4886-9116-6218f7b63f64)
+appuyez sur next pour le reste jursqu'à Confirmation
+![image](https://github.com/user-attachments/assets/09975f53-2baa-4bbc-a986-8418ae1e0d5b)
+![image](https://github.com/user-attachments/assets/e8b43a27-14f6-4b5a-87ba-ad2690815155)
+![image](https://github.com/user-attachments/assets/7f9a6f9f-9c6d-4fac-b5df-737e96ea62de)
+Promouvoir le serveur en tant que contrôleur de domain
+![image](https://github.com/user-attachments/assets/9d2104c3-d79b-4dfa-8e3e-d6243eb86950)
+
 
 
 ## Aide Supplémentaire
