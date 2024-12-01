@@ -126,12 +126,12 @@ Remplissez ensuite avec vos adresse ip
 
 ![image](https://github.com/user-attachments/assets/775e728a-e6a0-4178-95ee-07126bab2fea)
 
----
 ## Etape 7
 Revenons maintenant à notre menu de base qui se trouve sur le Server manager puis dans **local server** pour configurer les chose suivantes: 
 * Changez le nom de votre serveur. 
 * Configurez le bon fuseau horaire.
 
+---
 ### Configurez le bon fuseau horaire
 
 Voici la liste des instructions:
@@ -142,6 +142,7 @@ Voici la liste des instructions:
 
 ![image](https://github.com/user-attachments/assets/ebae60ec-54ce-44b0-a1f5-ce1463d41e3b)
 
+---
 ### Changez le nom de votre serveur
 
 Voici la liste des instructions:
