@@ -223,6 +223,21 @@ Dans mon journal de log, au moment où l'erreur se produit j'ai pu remarquer cet
 
 ![image](https://github.com/user-attachments/assets/2f3c78dd-79a2-4a27-b783-9fc1fa29d828)
 
+### Probleme avec Activite Directory Users and computer
+SI vous souhaitez supprimer un dossier que vous avez malencontreusement créé. comme ici le groupes dans utilisateurs il faut
+![image](https://github.com/user-attachments/assets/108aaa80-3490-4f3b-9495-b6063dc6af1f)
+![image](https://github.com/user-attachments/assets/3036387c-a357-4c9a-b136-fc0fa5ed2e53)
+
+<details>
+  <summary>Méthode à suivre pour activer la suppression</summary>
+
+![image](https://github.com/user-attachments/assets/e620b0b1-c51b-4b60-8f9e-659e04e3d50f)
+click droit sur le dossier a supprimer
+![image](https://github.com/user-attachments/assets/d29b4b34-d364-4987-b601-39d674e4104b)
+aller dans Objet, puis decocher la case et appliquez
+![image](https://github.com/user-attachments/assets/014b7b55-efde-4d05-8abf-88786b446b32)
+Cliquez sur Ok, vous pouvez maintenant supprimer le dossier groupes
+</details>  
 
 ---
 
