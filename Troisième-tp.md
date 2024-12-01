@@ -181,6 +181,17 @@ Promouvoir le serveur en tant que contrôleur de domain
 Laissez les options par défault jusqu'à l'installation final
 ![image](https://github.com/user-attachments/assets/69a46e48-d5c2-4fde-9b43-bc6c4963eff3)
 ![image](https://github.com/user-attachments/assets/7f9a6f9f-9c6d-4fac-b5df-737e96ea62de)
+Un fois l'installation terminer la VM va redemarrer et on peut voir ceci au lancement de notre Windows 
+![image](https://github.com/user-attachments/assets/8fc5301d-7ebf-45ba-abc5-1df2a1407314)
+Vous devez maintenant créer 3 nouveau dossier:
+* utilisateurs
+* groupes
+* ordinateurs
+![image](https://github.com/user-attachments/assets/aee3b0eb-e9a6-4687-800a-71105789b424)
+![image](https://github.com/user-attachments/assets/dd779b77-9c0f-46df-9c41-889da7123207)
+![image](https://github.com/user-attachments/assets/75fbca4c-431a-42fc-a337-eb1dc1956534)
+![image](https://github.com/user-attachments/assets/d2ad7087-b3e7-44cb-bba8-1af7eaac6081)
+
 
 
 ## Aide Supplémentaire
