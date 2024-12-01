@@ -180,6 +180,7 @@ Promouvoir le serveur en tant que contrôleur de domain
 ![image](https://github.com/user-attachments/assets/ce054fd9-6921-435e-ba1d-61312c70f8fb)
 ![image](https://github.com/user-attachments/assets/1cfff88d-f663-4aca-b903-ee843ad08102)
 Laissez les options par défault jusqu'à l'installation final
+![image](https://github.com/user-attachments/assets/69a46e48-d5c2-4fde-9b43-bc6c4963eff3)
 
 
 
