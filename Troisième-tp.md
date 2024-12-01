@@ -127,11 +127,31 @@ Remplissez ensuite avec vos adresse ip
 ![image](https://github.com/user-attachments/assets/775e728a-e6a0-4178-95ee-07126bab2fea)
 
 ---
+## Etape 7
+Revenons maintenant à notre menu de base qui se trouve sur le Server manager puis dans **local server** pour configurer les chose suivantes: 
+* Changez le nom de votre serveur. 
+* Configurez le bon fuseau horaire.
 
-Revenons maintenant à notre menu de base pour configurer les chose suivantes:  
+### Configurez le bon fuseau horaire
 
-![image](https://github.com/user-attachments/assets/a6ed6f94-c95d-4f25-9975-0e5b0b4d64c1)
-![image](https://github.com/user-attachments/assets/8c2d4de1-bd97-4356-b91b-783f1c58ccaf)
+Voici la liste des instructions:
+1. Cliquez sur la date en bleu à côté de Time zone.
+2. Puis appuyez sur Change time zone.
+3. Selectionnez votre fuseau horaire, ici Brussels
+4. Confirmez ensuite avec OK
+
+![image](https://github.com/user-attachments/assets/ebae60ec-54ce-44b0-a1f5-ce1463d41e3b)
+
+### Changez le nom de votre serveur
+
+Voici la liste des instructions:
+1. Cliquez sur le nom en bleu à côté de Computer name.
+2. Puis appuyez sur Change.
+3. Mettez le nom que vous souhaitez
+4. Confirmez ensuite avec OK
+
+![image](https://github.com/user-attachments/assets/b421981e-0026-4199-a518-fa6e36d97389)
+
 
 ## Aide Supplémentaire
 ### Problème avec `io-error`
