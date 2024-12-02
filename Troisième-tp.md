@@ -167,7 +167,7 @@ Vous pouvez aussi ajouter un domain.
 ---
 ### Server roles
 Nous allons maintenant choisir les roles que nous voulons pour notre serveur dans notre cas nous avons besoin de: 
-* AD-AS (Active Directory Domain Services)
+* AD-DS (Active Directory Domain Services)
 * DHCP
 * DNS
 
