@@ -164,6 +164,13 @@ Vous pouvez aussi ajouter un domain.
 ![image](https://github.com/user-attachments/assets/cfe16685-9a99-40b0-b87c-319c1ead168b)
 ![image](https://github.com/user-attachments/assets/52973ed6-c819-4903-9347-35e2a4f6850e)
 ![image](https://github.com/user-attachments/assets/82280f81-4fac-4079-bbf5-cadaacab5276)
+---
+### Server roles
+Nous allons maintenant choisir les roles que nous voulons pour notre serveur dans notre cas nous avons besoin de: 
+* AD-AS (Active Directory Domain Services)
+* DHCP
+* DNS
+
 ![image](https://github.com/user-attachments/assets/78a91705-f57a-440a-8a6b-11f66362f8e6)
 ![image](https://github.com/user-attachments/assets/cb72dfcc-53b3-4fea-9808-367cced25fbd)
 ![image](https://github.com/user-attachments/assets/e03b2d74-93a3-49c9-b1a6-395c36f374fa)
