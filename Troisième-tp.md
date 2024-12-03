@@ -212,7 +212,7 @@ Vous devez maintenant créer 3 nouveau dossier:
 ![image](https://github.com/user-attachments/assets/d461d973-d9e0-4dd2-b50d-3f30e3c256a5)
 1. selectionnez le dossier groupes que nous avons créé avant
 2. Mettez le nom du groupe que nous avons créé avant
-![image](https://github.com/user-attachments/assets/9d7eb2ce-ed39-4fa0-affc-b4ac9b596a82)
+![image](https://github.com/user-attachments/assets/236a72c6-2cf7-47bc-9c95-ec37fb2ca938)
 
 
 ## Aide Supplémentaire
