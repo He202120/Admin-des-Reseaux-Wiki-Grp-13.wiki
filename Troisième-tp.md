@@ -183,7 +183,7 @@ Nous allons maintenant choisir les roles que nous voulons pour notre serveur dan
 appuyez sur next pour le reste jursqu'à Confirmation
 ![image](https://github.com/user-attachments/assets/09975f53-2baa-4bbc-a986-8418ae1e0d5b)
 ![image](https://github.com/user-attachments/assets/e8b43a27-14f6-4b5a-87ba-ad2690815155)
-Promouvoir le serveur en tant que contrôleur de domain
+### Configuration du contrôleur de domain
 ![image](https://github.com/user-attachments/assets/ce054fd9-6921-435e-ba1d-61312c70f8fb)
 ![image](https://github.com/user-attachments/assets/1cfff88d-f663-4aca-b903-ee843ad08102)
 Laissez les options par défault jusqu'à l'installation final
