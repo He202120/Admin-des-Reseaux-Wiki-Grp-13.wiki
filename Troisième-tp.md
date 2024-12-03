@@ -192,7 +192,6 @@ Laissez les options par défault jusqu'à l'installation final
 ![image](https://github.com/user-attachments/assets/69a46e48-d5c2-4fde-9b43-bc6c4963eff3)
 ![image](https://github.com/user-attachments/assets/8b1b61f8-1425-4a7e-b57f-e350006a97f9)
 
-![image](https://github.com/user-attachments/assets/7f9a6f9f-9c6d-4fac-b5df-737e96ea62de)
 Un fois l'installation terminer la VM va redemarrer et on peut voir ceci au lancement de notre Windows 
 ![image](https://github.com/user-attachments/assets/8fc5301d-7ebf-45ba-abc5-1df2a1407314)
 Vous devez maintenant créer 3 nouveau dossier:
