@@ -186,8 +186,7 @@ appuyez sur next pour le reste jursqu'à Confirmation
 ### Configuration du contrôleur de domain
 Une notification est maintenant apparu dans notre boîte de notification. Cliquez sur le petit drapeau en haut à droite et cliquez sur `Promote this server to a domain controller`
 ![image](https://github.com/user-attachments/assets/5050c7d7-97ff-4610-a880-6c75b96780e5)
-
-![image](https://github.com/user-attachments/assets/ce054fd9-6921-435e-ba1d-61312c70f8fb)
+![image](https://github.com/user-attachments/assets/50a9996b-36e6-4f9c-89f7-2ea823f90e69)
 ![image](https://github.com/user-attachments/assets/1cfff88d-f663-4aca-b903-ee843ad08102)
 Laissez les options par défault jusqu'à l'installation final
 ![image](https://github.com/user-attachments/assets/69a46e48-d5c2-4fde-9b43-bc6c4963eff3)
