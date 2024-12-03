@@ -170,6 +170,7 @@ Nous allons maintenant choisir les roles que nous voulons pour notre serveur dan
 * AD-DS (Active Directory Domain Services)
 * DHCP
 * DNS
+* File and Storage Services
 
 ![image](https://github.com/user-attachments/assets/78a91705-f57a-440a-8a6b-11f66362f8e6)
 ![image](https://github.com/user-attachments/assets/cb72dfcc-53b3-4fea-9808-367cced25fbd)
