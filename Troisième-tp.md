@@ -199,6 +199,7 @@ Vous devez maintenant créer 3 nouveau dossier:
 * utilisateurs
 * groupes
 * ordinateurs
+![image](https://github.com/user-attachments/assets/4e81a250-1315-4e8a-9a73-99863abee185)
 ![image](https://github.com/user-attachments/assets/aee3b0eb-e9a6-4687-800a-71105789b424)
 ![image](https://github.com/user-attachments/assets/dd779b77-9c0f-46df-9c41-889da7123207)
 ![image](https://github.com/user-attachments/assets/75fbca4c-431a-42fc-a337-eb1dc1956534)
