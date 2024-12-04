@@ -276,6 +276,29 @@ Nous allons maintenant déplacer l'ordinateur que nous venons de connecter à no
 
 </details>
 
+## Implémentation du GPO (Group Policy Object)
+C'est un outil qui va nous servir à contrôler les paramètres des utilisateurs et ordinateurs dans notre réseau. Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
+
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+
+  ![image](https://github.com/user-attachments/assets/1b797268-8295-4d5a-8b18-a73f21b62e3d)  
+
+  Une fenêtre comme celle-ci devrait s'ouvrir, où vous pouvez déjà vous diriger dans Domains > formation-13.lab > Group Policy Objects. Vous pouvez ensuite double cliquer sur Group Policy Objects.  
+
+  ![image](https://github.com/user-attachments/assets/632146af-ee17-4309-b383-977444e06076)  
+
+  Une fois dedans, vous pouvez voir à votre droite qu'il existe déjà 2 fichiers de Policy, nous allons en creer un nouveau. Pour ce faire, cliquez droit et selectionnez "New". Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/6896e3b1-7151-44de-8f58-ec9fe1b5da82)  
+
+  Vous pouvez la nommer comme vous le souhaitez, ici nous l'appelons "Groupe 13 Policy".  
+
+  ![image](https://github.com/user-attachments/assets/6f5d5a5e-ba82-4124-8622-10128ff09d4f)
+
+</details>
+
+
 
 
 
