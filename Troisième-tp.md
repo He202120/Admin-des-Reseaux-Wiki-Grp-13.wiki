@@ -229,10 +229,21 @@ coucou
 ![image](https://github.com/user-attachments/assets/75e49310-0e0b-46cc-8697-319d21bebc8a)
 ![image](https://github.com/user-attachments/assets/eb2a9cbb-6474-401c-b6db-d3c6c4c325d7)
 ![image](https://github.com/user-attachments/assets/d461d973-d9e0-4dd2-b50d-3f30e3c256a5)
-1. selectionnez le dossier groupes que nous avons créé avant
-2. Mettez le nom du groupe que nous avons créé avant
 ![image](https://github.com/user-attachments/assets/236a72c6-2cf7-47bc-9c95-ec37fb2ca938)
 
+## Configuration de la machine client
+Nous allons maintenant configurer la machine qui va nous servir de client. Pour cela nous allons réutiliser notre ISO windows server pour avoir une machine windows mais nous n'exploiterons pas les fonctionnalités Server Controller. Une fois notre machine installée (Vous pouvez refaire à l'identique les premières Etapes pour creer votre VM), nous devons lui attribuer une ip tout comme la machine server mais cette fois elle doit être dans le sous-réseaux `10.13.2.0` et on doit **ABSOLUMENT** lui donner l'ip de la machine server (`10.13.1.1`) comme DNS. Voir ci-dessous.  
+
+![image](https://github.com/user-attachments/assets/0fa95eb0-4b39-4c23-aeab-4db601629a3a)
+
+Une fois votre machine redemarrée, vous pouvez comme pour la machine server aller lui donner un nom et un domaine, qui dans notre cas sera celui de notre windows server `formation-13.lab`. Voir les étapes ci-dessous 
+<details>
+  <summary>➤ Cliquez ici pour afficher le tuto d'installation</summary>
+  Vous pouvez double-cliquer sur le nom en bleu.
+  ![image](https://github.com/user-attachments/assets/599c5107-c85c-4707-8c70-e353eef16549)
+  N'oubliez pas d'appliquer sur OK
+  ![image](https://github.com/user-attachments/assets/58efedd7-5019-46a0-b116-1e170df2e2ae)
+</details>
 
 ## Aide Supplémentaire
 ### Problème avec `io-error`
