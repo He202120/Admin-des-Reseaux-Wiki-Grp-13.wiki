@@ -1,4 +1,4 @@
-# Création d'un Active Director
+# Création d'un Active Directory
 Labo réalisé par Charlier Martin et Zanmo Wilfried
 ## Avant propos
 Active Directory (abrégé AD) est une base de données centralisée qui regroupe les informations relatives aux utilisateurs et aux ressources d'un réseau Windows, telles que les ordinateurs, les partages et les imprimantes. Élément central de l’infrastructure réseau Windows, il facilite la gestion des accès aux ressources (sécurité) et leur localisation.  
