@@ -158,7 +158,7 @@ Vous pouvez aussi ajouter un domain.
 ![image](https://github.com/user-attachments/assets/def4b056-61d1-49ba-b3fb-7f5d5bbd2e56)
 
 
-## Etape 8 : Configuration du Domain Server
+## Etape 8 : Configuration des Roles et des Features
 
 ![image](https://github.com/user-attachments/assets/11bd6662-6970-401b-bb9d-0b8f4a04cce3)
 ![image](https://github.com/user-attachments/assets/cfe16685-9a99-40b0-b87c-319c1ead168b)
