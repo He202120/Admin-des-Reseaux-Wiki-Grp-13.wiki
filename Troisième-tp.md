@@ -298,6 +298,40 @@ C'est un outil qui va nous servir à contrôler les paramètres des utilisateurs
 
 </details>
 
+## Implémentation du NTP (Network Time Protocol)
+Il va nous servir ici à synchroniser l'heure entre nos différents appareils (client), ce qui est indispensable au bon fonctionnement de certaines applications. Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
+
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+
+  ![image](https://github.com/user-attachments/assets/e20b6dc0-5057-4f82-a3fa-ada166688050)  
+
+  Toujours au niveau de nos "Group Policy Objects" comme pour la configuration de notre GPO. Nous allons maintenant faire clique-droit sur la Policy que nous venons de creer qui devrais s'appeller "Group13 Policy" et selectionner **Edit**. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/8c864c4d-3580-4919-a075-61c49b8382d8)  
+
+  Vous allez apparaître sur une fenêtre comme cela et vous pouvez alors vous diriger dans `Computer Configuration > Policies > Administrative Templates... > System > Windows Time Service > Time Providers`. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/2a47e58a-72e7-437e-8643-d4fad80b1ff7)  
+
+  Vous pouvez alors cliquer-gauche sur 'Time Providers'  
+
+  ![image](https://github.com/user-attachments/assets/4461b7fa-1db8-43d9-9cf3-c36be46c184e)  
+
+  Vous allez alors votre à votre droite qu'il y a 3 fichiers dans le dossier 'Time Providers'. Voici ce qu'il faut faire sur chaque de ces fichiers:  
+  1. Faites un double click dessus et activez l'option Enable qui se trouve à droite.
+  2. Faites un double click dessus et activez l'option Enable qui se trouve à droite.
+  3. Ne faites rien dessus.  
+
+  ![image](https://github.com/user-attachments/assets/21aa9302-3fe7-4863-9138-92c4baf264af)  
+  ![image](https://github.com/user-attachments/assets/acfdeb33-550f-4ec8-bb75-c3b186b1b2ce)  
+
+  Vous pouvez alors vérifier que vos 2 fichiers sont bien passé en 'Enabled'  
+
+  ![image](https://github.com/user-attachments/assets/8655104c-6e5c-4b94-8c5f-85a632886808)
+
+</details>
+
 
 
 
