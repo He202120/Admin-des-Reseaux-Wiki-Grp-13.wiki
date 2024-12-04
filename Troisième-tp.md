@@ -171,16 +171,27 @@ Nous allons maintenant choisir les roles que nous voulons pour notre serveur dan
 * DHCP
 * DNS
 * File and Storage Services
-
+---
+### Ajout AD-DS (Active Directory Domain Services)
 ![image](https://github.com/user-attachments/assets/78a91705-f57a-440a-8a6b-11f66362f8e6)
 ![image](https://github.com/user-attachments/assets/cb72dfcc-53b3-4fea-9808-367cced25fbd)
+---
+### Ajout DHCP Server
 ![image](https://github.com/user-attachments/assets/e03b2d74-93a3-49c9-b1a6-395c36f374fa)
 ![image](https://github.com/user-attachments/assets/d7fef3f8-c7df-4590-851d-a6c54bb4d4ec)
+---
+### Ajout DNS Server
 ![image](https://github.com/user-attachments/assets/ff53fec3-e42f-4b3e-97d7-99e33db54df6)
 ![image](https://github.com/user-attachments/assets/4db919da-0d7b-48dd-b6e1-563a81eaf0ea)
+---
+### Features
 ![image](https://github.com/user-attachments/assets/a479363d-66d5-432d-895e-4e8d07680422)
+---
+### AD-DS
 ![image](https://github.com/user-attachments/assets/8dd9e070-cad2-4886-9116-6218f7b63f64)
-appuyez sur next pour le reste jursqu'à Confirmation
+  
+**appuyez sur next pour le reste, jusqu'à confirmation**
+
 ![image](https://github.com/user-attachments/assets/09975f53-2baa-4bbc-a986-8418ae1e0d5b)
 ![image](https://github.com/user-attachments/assets/e8b43a27-14f6-4b5a-87ba-ad2690815155)
 ### Configuration du contrôleur de domain
