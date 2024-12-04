@@ -371,17 +371,46 @@ Nous allons utiliser ce protocole qui permet de se connecter et de contrôler un
 
   ![image](https://github.com/user-attachments/assets/23499ac3-ca87-4ff3-abcc-6c77a0648868)  
 
-  
-
-
-
-
-
-
 </details>
 
+## Application d'un GPO à un groupe
+Maintenant que nous avons modifié les paramètres de notre GPO, nous allons le lier au groupe "groupe13" afin que les politique configurées s'appliquent à tous les membres de ce groupe. Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
 
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
 
+  ![image](https://github.com/user-attachments/assets/e20b6dc0-5057-4f82-a3fa-ada166688050)  
+
+  Dirigez-vous alors dans `Domains > formation-13.lab > groupes`. Faites un clique-droit sur 'groupes' et cliquez sur **Link an Existing GPO**. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/13649e04-2706-4eb1-9283-733c599d8b93)  
+
+  Une fenêtre va alors apparaître, et vous devez selectionner notre groupe de politique c'est-à-dire 'Group13 Policy' et appuyer sur 'OK'. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/3f1c95c7-76ce-4a90-aa34-d679fec83529)  
+
+  Dirigez-vous alors dans `Domains > formation-13.lab > Group Policy Objects > [votre policy]`. Faites un clique-gauche sur '[votre policy]'. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/968b5418-e69d-4799-b60e-6a274b7b556b)  
+
+  Vous pouvez alors regarder dans la fenêtre à droite le menu s'ouvrir. Nous allons devoir ajouter notre groupe au 'Policy Group' que nous avons créé en cliquant sur **Add...**. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/e9ee654a-92c9-415a-bb6c-41dae506e81a)  
+
+  Une fenêtre va alors s'ouvrir, et nous allons devoir selectionner notre groupe et vérifier s'il existe en appuyant sur 'Check Names'. Une fois votre groupe vérifié, vous pouvez cliquer sur 'OK'. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/e7b72743-5687-4bc1-8881-021b000213ed)  
+
+  Nous allons enlever 'Authenticated Users' pour que seuls les utilisateurs connectés qui font parties du groupe "groupe13" puissent utiliser ce GPO. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/7e195e81-5835-45c7-9ca9-e64b23b04fbb)  
+
+  Deux message de confirmation vont alors apparaîtres, vous pouvez appuyer sur 'Yes' pour les deux. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/a5050bd0-71fb-42ef-b1f0-6178a7dc01d3)  
+  ![image](https://github.com/user-attachments/assets/75ec41ac-e5e7-4cfb-b3a6-bd09f9242fa1)
+
+</details>
 
 
 ## Aide Supplémentaire
