@@ -332,6 +332,29 @@ Il va nous servir ici à synchroniser l'heure entre nos différents appareils (c
 
 </details>
 
+## Configuration de la Password Policy (politique de mot de passe)
+C'est un ensemble de règles pour renforcer la sécurité des mots de passe pour nos comptes utilisateurs (client). Pour ce faire, restez dans le menu où nous étions précédemment et suivez ces étapes:  
+
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+
+  vous pouvez alors vous diriger dans `Computer Configuration > Policies > Windows Settings > Security Settings > Password Policy` et cliquer gauche sur Password Policy. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/ebcf2906-f993-447d-80a3-878e032a68b3)  
+
+  Vous allez alors voir sur votre droite, qu'il y a plusieurs fichier dans le dossier 'Password Policy', celui qui nous intéresse s'appelle **Password must meet complexity requirements**. Vous pouvez double-cliquer dessus. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/e1da462b-5892-42bf-8d7c-fcb486ffadc8)  
+
+  Vous devez maintenant 'Enabled' cette fonctionnalité. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/5ef055d9-a126-4237-8e00-25c1fa67f17f)  
+
+</details>
+
+
+
+
 
 
 
