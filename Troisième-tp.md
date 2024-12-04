@@ -238,12 +238,47 @@ Nous allons maintenant configurer la machine qui va nous servir de client. Pour 
 
 Une fois votre machine redemarrée, vous pouvez comme pour la machine server aller lui donner un nom et un domaine, qui dans notre cas sera celui de notre windows server `formation-13.lab`. Voir les étapes ci-dessous 
 <details>
-  <summary>➤ Cliquez ici pour afficher le tuto d'installation</summary>
-  Vous pouvez double-cliquer sur le nom en bleu.
-  ![image](https://github.com/user-attachments/assets/599c5107-c85c-4707-8c70-e353eef16549)
-  N'oubliez pas d'appliquer sur OK
-  ![image](https://github.com/user-attachments/assets/58efedd7-5019-46a0-b116-1e170df2e2ae)
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+
+  Vous pouvez double-cliquer sur le nom en bleu.  
+
+  ![image](https://github.com/user-attachments/assets/599c5107-c85c-4707-8c70-e353eef16549)  
+
+  N'oubliez pas d'appliquer sur OK.  
+
+  ![image](https://github.com/user-attachments/assets/58efedd7-5019-46a0-b116-1e170df2e2ae)  
+
+   Après cela une fenêtre vous demandant un mot de passe et votre nom d'utilisateur va s'ouvrir, il s'agit du mot de passe et du nom d'utilisateur que vous avez assigné à votre utilisateur du côté du Server.  
+
+  ![image](https://github.com/user-attachments/assets/412d4c08-b64b-447d-9a94-63e1fb1da489)  
+
+  Vous devez alors recevoir un message de confirmation comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/06df2c9f-d1fa-4943-8811-5503efedf69c)
+
 </details>
+
+## Déplacement de la machine dans l'Organizational Unit
+Nous allons maintenant déplacer l'ordinateur que nous venons de connecter à notre domaine (notre machine client) vers l'Organizational Unit. Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes: 
+
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+
+  ![image](https://github.com/user-attachments/assets/12d34229-08f3-418b-9349-484579b1f1bc)  
+
+  Une fenêtre comme celle-ci va alors s'ouvrir, vous pouvez vous diriger dans **Computers** pour voir que votre machine client à bien été détecté  
+
+  ![image](https://github.com/user-attachments/assets/10da7207-c775-42b4-9af7-ea5a8b44df06)  
+
+  Vous pouvez maintenant faire glisser notre machine **WIN-CLIENT** en maintenant votre click-droit souris et le faire glisser dans **ordinateurs**. Une fois cela fait vous devriez recevoir un message d'alert comme ceci qui vous pouvez accepter en cliquant sur "Yes"  
+
+  ![image](https://github.com/user-attachments/assets/6f437b94-b4ac-4bb8-a97c-47547cf14d3a)  
+
+</details>
+
+
+
+
 
 ## Aide Supplémentaire
 ### Problème avec `io-error`
