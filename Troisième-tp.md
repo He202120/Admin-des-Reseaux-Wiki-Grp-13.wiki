@@ -191,10 +191,15 @@ Nous allons maintenant choisir les roles que nous voulons pour notre serveur dan
 ![image](https://github.com/user-attachments/assets/8dd9e070-cad2-4886-9116-6218f7b63f64)
   
 **appuyez sur next pour le reste, jusqu'à confirmation**
-
+---
+### Confirmation de la configuration
 ![image](https://github.com/user-attachments/assets/09975f53-2baa-4bbc-a986-8418ae1e0d5b)
+---
+### Progression d'installation
 ![image](https://github.com/user-attachments/assets/e8b43a27-14f6-4b5a-87ba-ad2690815155)
-### Configuration du contrôleur de domain
+
+
+## Configuration du contrôleur de domain
 Une notification est maintenant apparu dans notre boîte de notification. Cliquez sur le petit drapeau en haut à droite et cliquez sur `Promote this server to a domain controller`
 ![image](https://github.com/user-attachments/assets/5050c7d7-97ff-4610-a880-6c75b96780e5)
 ![image](https://github.com/user-attachments/assets/50a9996b-36e6-4f9c-89f7-2ea823f90e69)
