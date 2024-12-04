@@ -459,6 +459,43 @@ Cliquez sur Ok, vous pouvez maintenant supprimer le dossier groupes
 </details>  
 
 ---
+## Réponses aux questions
+
+### À quoi correspond l’acronyme “FSMO” dans le cadre de ce cours ?  
+**FSMO** signifie **Flexible Single Master Operation**. C’est un concept dans Active Directory qui définit des rôles spécifiques pour s’assurer que le domaine fonctionne correctement, notamment pour gérer l’authentification et les autorisations des utilisateurs sans interruption.  
+
+Il existe plusieurs rôles FSMO, chacun avec une fonction spécifique :  
+- **RID Master** : Gère l’attribution des identifiants uniques pour les objets.  
+- **PDC Emulator** : Sert de point de synchronisation pour l'heure et assure la compatibilité avec les anciens systèmes.  
+- **Domain Naming Master** : Gère les noms des domaines dans la forêt.  
+- **Infrastructure Master** : Met à jour les références d’objet entre domaines.  
+
+---
+
+### Qu’est-ce qu’une GPO et à quoi ça sert ?  
+Une **GPO (Group Policy Object)** est un ensemble de règles ou de paramètres qu’on applique à un groupe d’utilisateurs ou d’ordinateurs dans un réseau Active Directory.  
+
+En gros, ça permet de configurer et de contrôler certains comportements ou paramètres automatiquement. Par exemple :  
+- Forcer les utilisateurs à choisir des mots de passe complexes.  
+- Configurer l’accès au bureau à distance (RDP).  
+- Synchroniser l’heure avec un serveur NTP.  
+
+C’est super pratique pour appliquer des réglages uniformes à plusieurs utilisateurs ou machines sans devoir le faire à la main.
+
+---
+
+### Dans les User Groups, quelle est la différence entre un Security Group et un Distribution Group ?  
+
+- **Security Group** : Sert à donner des permissions d’accès à des ressources (par exemple, un dossier partagé ou une imprimante).  
+- **Distribution Group** : Sert uniquement à envoyer des emails à un groupe d’utilisateurs (comme une liste de diffusion).  
+
+#### Les différents scopes d’un Security Group :  
+Il y a trois niveaux d’utilisation (ou *scopes*) pour un Security Group :  
+1. **Domain Local** : Utilisable uniquement dans le domaine où il a été créé.  
+2. **Global** : Fonctionne dans tout l’Active Directory où il a été créé, mais limité à ce domaine.  
+3. **Universal** : Fonctionne partout dans la forêt Active Directory.  
+
+---
 
 ## Références
 Site qui parle de io-error
