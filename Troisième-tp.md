@@ -352,9 +352,33 @@ C'est un ensemble de règles pour renforcer la sécurité des mots de passe pour
 
 </details>
 
+## Configuration du RDP
+Nous allons utiliser ce protocole qui permet de se connecter et de contrôler un ordinnateur à distance via une interface graphique. Il va surtout servir à l'administation. Pour ce faire, restez toujours dans le menu où nous étions précédemment et suivez ces étapes:  
+
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+
+  vous pouvez alors vous diriger dans `Computer Configuration > Policies > Administrative Templates:... > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections` et cliquer gauche sur Connections. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/b7f69e8c-73fc-4c08-b1a3-242447bf9fa9)  
+  ![image](https://github.com/user-attachments/assets/805f5114-f636-4b08-afaf-0bc087a5ebfe)  
+
+  Vous allez alors voir sur votre droite, qu'il y a plusieurs fichier dans le dossier 'Connections', celui qui nous intéresse s'appelle **Allow users to connect remotely by using Remote Desktop Service**. Vous pouvez double-cliquer dessus. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/e53c0151-2f66-4251-bdec-28305f2e3dc0)  
+
+  Vous devez 'Enabled' cette fonctionnalité. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/23499ac3-ca87-4ff3-abcc-6c77a0648868)  
+
+  
 
 
 
+
+
+
+</details>
 
 
 
