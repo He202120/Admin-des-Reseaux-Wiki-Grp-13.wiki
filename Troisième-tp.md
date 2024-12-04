@@ -158,7 +158,9 @@ Vous pouvez aussi ajouter un domain.
 ![image](https://github.com/user-attachments/assets/def4b056-61d1-49ba-b3fb-7f5d5bbd2e56)
 
 
-## Etape 8 : Configuration des Roles et des Features
+## Etape 8 : Configuration des Roles et des Features  
+
+Nous allons maintenant choisir les rôles et les features qui nous permettront le bon fonctionnement de nos différents services comme le DHCP, DNS et AD-DS (Active Directory Domain Services). Si nous ne les installons pas, ils n'apparaîtront pas sur notre Server Manager.
 
 ![image](https://github.com/user-attachments/assets/11bd6662-6970-401b-bb9d-0b8f4a04cce3)
 ![image](https://github.com/user-attachments/assets/cfe16685-9a99-40b0-b87c-319c1ead168b)
