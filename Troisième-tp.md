@@ -212,6 +212,9 @@ Laissez les options par défault jusqu'à l'installation final
 
 Un fois l'installation terminer la VM va redemarrer et on peut voir ceci au lancement de notre Windows 
 ![image](https://github.com/user-attachments/assets/8fc5301d-7ebf-45ba-abc5-1df2a1407314)
+
+
+
 ## Création des différentes parties de Active Directory
 Nous allons maintenant nous occuper de créer les différentes intervenants de notre Active Directory. Tout d'abord nous aurons les utilisateurs qui sont souvent associés aux employés. Ensuite, nous aurons les groupes qui vont nous permettre de regrouper nos utilisateurs. Pour finir, nous aurons les ordinateurs qui vont représenter les différentes machines de notre système. Petit récap, nous aurons donc:  
 * utilisateurs
@@ -240,16 +243,36 @@ Nous allons commencer par les utiliseurs, Pour ce faire rendez-vous dans sur la 
   4. Le début de votre mail
   5. Votre ID de connexion windows  
 
-  ![image](https://github.com/user-attachments/assets/384dff01-7979-4a1d-adb4-dc2d5b494014)
+  ![image](https://github.com/user-attachments/assets/384dff01-7979-4a1d-adb4-dc2d5b494014)  
 
+  Vous allez ensuite devoir choisir un mot de passe pour le compte que vous venez de créer. Petit conseil, utilisez un mot de passe robuste et sélectionnez l'option 'User must change password at next logon' ce qui permettra à l'utilisateurs de modifier sont mot de passe à la première connexion.  
 
-
-
+  ![image](https://github.com/user-attachments/assets/d5149e0e-7fa0-40c6-8c94-56bb6ed4ee95)
 
 </details>
 
+### Création d'un groupe
+Nous allons ensuite créer un groupe pour nos utilisateurs, Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
 
+  Vous devez alors faire comme pour les utilisateurs, dans le répertoire `form13.lab` nous allons ajouter un dossier **groupes**. Comme ceci:  
 
+  ![image](https://github.com/user-attachments/assets/dd10369c-d11c-429b-afb9-566e3b3a0b4d)  
+
+  Appelez le **groupes**  
+
+  ![image](https://github.com/user-attachments/assets/e35224e1-59e5-4d2a-bfbd-020aef1ddb19)  
+
+  Nous allons ensuite créer notre groupe dans le répertoire, pour ce faire cliquez-gauche sur le nouveau dossier **groupes** et cliquez sur la petite icone dans le rectangle rouge au-dessus sur l'image ci-dessous. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/e44559ef-20f2-4d2a-a29b-5f47f5da4a12)  
+
+  Une fenêtre va alors apparaître, vous devez renseigner un nom et le reste peut être laisser par défaut. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/bae0eaf5-58d4-446c-8d45-b8b81a604368)  
+
+</details>
 
 
 
