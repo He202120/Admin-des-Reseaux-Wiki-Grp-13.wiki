@@ -222,7 +222,7 @@ Nous allons maintenant nous occuper de créer les différentes intervenants de n
 * ordinateurs
 
 ### Création utilisateurs
-Nous allons commencer par les utiliseurs, Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
+Nous allons commencer par les utiliseurs. Pour ce faire, rendez-vous dans sur la machine Server et suivez ces étapes:  
 <details>
   <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
 
@@ -252,7 +252,7 @@ Nous allons commencer par les utiliseurs, Pour ce faire rendez-vous dans sur la 
 </details>
 
 ### Création d'un groupe
-Nous allons ensuite créer un groupe pour nos utilisateurs, Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
+Nous allons ensuite créer un groupe pour nos utilisateurs. Pour ce faire, rendez-vous dans sur la machine Server et suivez ces étapes:  
 <details>
   <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
 
@@ -274,22 +274,22 @@ Nous allons ensuite créer un groupe pour nos utilisateurs, Pour ce faire rendez
 
 </details>
 
+### Assignation de notre utilisateur dans notre groupe
+Nous allons maintenant assigner l'utilisateur que nous venons de créer à notre groupe. Pour ce faire, suivez les étapes qui suivent:  
 
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
 
-![image](https://github.com/user-attachments/assets/4e81a250-1315-4e8a-9a73-99863abee185)
-![image](https://github.com/user-attachments/assets/aee3b0eb-e9a6-4687-800a-71105789b424)
-![image](https://github.com/user-attachments/assets/dd779b77-9c0f-46df-9c41-889da7123207)
-![image](https://github.com/user-attachments/assets/75fbca4c-431a-42fc-a337-eb1dc1956534)
-![image](https://github.com/user-attachments/assets/d2ad7087-b3e7-44cb-bba8-1af7eaac6081)
-![image](https://github.com/user-attachments/assets/25901062-b863-4bad-8d54-91941c5684cd)
-![image](https://github.com/user-attachments/assets/3284206c-e8ef-4b12-887c-1d2b2117a9ad)  
-coucou  
-![image](https://github.com/user-attachments/assets/d82eb92c-c751-4fbf-a526-bcb9f4425399)
-![image](https://github.com/user-attachments/assets/91f92d8c-7634-47e7-a0c6-97ce33c94ffc)
-![image](https://github.com/user-attachments/assets/75e49310-0e0b-46cc-8697-319d21bebc8a)
-![image](https://github.com/user-attachments/assets/eb2a9cbb-6474-401c-b6db-d3c6c4c325d7)
-![image](https://github.com/user-attachments/assets/d461d973-d9e0-4dd2-b50d-3f30e3c256a5)
-![image](https://github.com/user-attachments/assets/236a72c6-2cf7-47bc-9c95-ec37fb2ca938)
+  Sur notre dossier utilisateurs, faites un clique-gauche et regardez ensuite dans la fenêtre à droite. Vous devriez voir l'utilisateur que vous avez créé précédemment. Cliquez dessus et sélectionnez la petite icone en haut dans le carré rouge sur l'image qui suit. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/3ea2114f-82db-4102-852e-5c6071147870)  
+
+  Une fenêtre va alors apparaître, vous pouvez laisser les 2 paramètres du dessus par défaut. Dans le paramètre du dessous, vous devez renseigner le nom de votre groupe. Comme ceci:  
+
+  ![image](https://github.com/user-attachments/assets/24dd4edc-1dc7-47c1-b705-b168c8d739cb)
+
+</details>
+
 
 ## Configuration de la machine client
 Nous allons maintenant configurer la machine qui va nous servir de client. Pour cela nous allons réutiliser notre ISO windows server pour avoir une machine windows mais nous n'exploiterons pas les fonctionnalités Server Controller. Une fois notre machine installée (Vous pouvez refaire à l'identique les premières Etapes pour creer votre VM), nous devons lui attribuer une ip tout comme la machine server mais cette fois elle doit être dans le sous-réseaux `10.13.2.0` et on doit **ABSOLUMENT** lui donner l'ip de la machine server (`10.13.1.1`) comme DNS. Voir ci-dessous.  
