@@ -212,10 +212,12 @@ Laissez les options par défault jusqu'à l'installation final
 
 Un fois l'installation terminer la VM va redemarrer et on peut voir ceci au lancement de notre Windows 
 ![image](https://github.com/user-attachments/assets/8fc5301d-7ebf-45ba-abc5-1df2a1407314)
-Vous devez maintenant créer 3 nouveau dossier:
+## Création des différentes parties de Active Directory
+Nous allons maintenant nous occuper de créer les différentes intervenants de notre Active Directory. Tout d'abord nous aurons les utilisateurs qui sont souvent associés aux employés. Ensuite, nous aurons les groupes qui vont nous permettre de regrouper nos utilisateurs. Pour finir, nous aurons les ordinateurs qui vont représenter les différentes machines de notre système. Petit récap, nous aurons donc:  
 * utilisateurs
 * groupes
 * ordinateurs
+
 ![image](https://github.com/user-attachments/assets/4e81a250-1315-4e8a-9a73-99863abee185)
 ![image](https://github.com/user-attachments/assets/aee3b0eb-e9a6-4687-800a-71105789b424)
 ![image](https://github.com/user-attachments/assets/dd779b77-9c0f-46df-9c41-889da7123207)
