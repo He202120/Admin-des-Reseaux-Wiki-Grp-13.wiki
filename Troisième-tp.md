@@ -218,6 +218,41 @@ Nous allons maintenant nous occuper de créer les différentes intervenants de n
 * groupes
 * ordinateurs
 
+### Création utilisateurs
+Nous allons commencer par les utiliseurs, Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
+<details>
+  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+
+  ![image](https://github.com/user-attachments/assets/20379ab9-7ebd-4094-aa2a-434e338ea15d)  
+
+  Nous allons dans form13.lab, faites clique-gauche dessus, sélectionnez ensuite la création d'un nouvel objet (le carré rouge au-dessus sur la capture d'écran qui suit)  
+
+  ![image](https://github.com/user-attachments/assets/35cbcf0e-25f8-4807-9a4b-23832c80cfab)  
+
+  Vous allez vous diriger sur le nouveau dossier que nous venons de créer **utilisateurs**, ensuite vous pouvez sélectionner la création d'un nouvel utilisateur (rectangle rouge au-dessus de la capture d'écran qui suit)  
+
+  ![image](https://github.com/user-attachments/assets/9cb34a3e-a4bc-4a05-8b65-a1ca1d4ce7a1)  
+
+  Une fenêtre va alors apparaître, et vous devez rentrer les informations suivantes:  
+  1. Votre Nom
+  2. Votre Prénom
+  3. Votre Nom et Prénom
+  4. Le début de votre mail
+  5. Votre ID de connexion windows  
+
+  ![image](https://github.com/user-attachments/assets/384dff01-7979-4a1d-adb4-dc2d5b494014)
+
+
+
+
+
+</details>
+
+
+
+
+
+
 ![image](https://github.com/user-attachments/assets/4e81a250-1315-4e8a-9a73-99863abee185)
 ![image](https://github.com/user-attachments/assets/aee3b0eb-e9a6-4687-800a-71105789b424)
 ![image](https://github.com/user-attachments/assets/dd779b77-9c0f-46df-9c41-889da7123207)
