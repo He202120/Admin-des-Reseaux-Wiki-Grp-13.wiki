@@ -74,9 +74,12 @@ Le **maître d’infrastructure** met à jour les références inter-domaines lo
   - Éteindre le contrôleur de domaine détenant le rôle de Schema Master.
   - Tenter d'ajouter un nouvel attribut au schéma avec ADSI Edit.
 - **Questions** :
-  - Que constatez-vous ?
-  - Pourquoi les modifications au schéma ne peuvent-elles pas être effectuées ?
-  - Notez les étapes et les résultats observés.
+  - Que constatez-vous ?   
+l’opération échoue. Un message d’erreur apparaît, indiquant que le schéma ne peut pas être modifié ou que le contrôleur de domaine requis est inaccessible.
+  - Pourquoi les modifications au schéma ne peuvent-elles pas être effectuées ?  
+Le rôle de Schema Master est requis pour traiter toutes les mises à jour du schéma dans Active Directory.   
+  - Notez les étapes et les résultats observés.   
+Les modifications sont bloquées et ne peuvent pas être validées tant que le contrôleur de domaine détenant le rôle de Schema Master n’est pas en ligne ou que le rôle n’est pas transféré.  
 
 ### 2.2. Domain Naming Master
 - **Scénario** : Simulation de panne.
@@ -84,9 +87,12 @@ Le **maître d’infrastructure** met à jour les références inter-domaines lo
   - Éteindre le contrôleur de domaine détenant le rôle de Domain Naming Master.
   - Tenter d'ajouter un nouveau domaine via "Active Directory Domains and Trusts".
 - **Questions** :
-  - Que constatez-vous ?
-  - Pourquoi la création d’un nouveau domaine échoue ?
-  - Notez les étapes et les résultats observés.
+  - Que constatez-vous ?  
+l’opération échoue. Vous recevez une erreur indiquant que le contrôleur de domaine responsable de la gestion des modifications de l'espace de noms est inaccessible.   
+  - Pourquoi la création d’un nouveau domaine échoue ?  
+Sans le rôle, il est impossible de vérifier l’unicité et la cohérence de l’espace de noms au sein de la forêt, une étape essentielle avant la création d’un nouveau domaine.
+  - Notez les étapes et les résultats observés.   
+Aucune modification ou ajout ne peut être effectué.  
 
 ### 2.3. RID Master
 - **Scénario** : Simulation de panne.
@@ -94,9 +100,12 @@ Le **maître d’infrastructure** met à jour les références inter-domaines lo
   - Éteindre le contrôleur de domaine détenant le rôle de RID Master.
   - Tenter de créer dix nouveaux utilisateurs via "Active Directory Users and Computers".
 - **Questions** :
-  - Que constatez-vous ?
-  - Pourquoi la création des nouveaux utilisateurs peut-elle échouer ?
-  - Notez les étapes et les résultats observés.
+  - Que constatez-vous ?  
+
+  - Pourquoi la création des nouveaux utilisateurs peut-elle échouer ?  
+Si le RID Master est indisponible et qu’un contrôleur de domaine a épuisé son pool de RID, il ne peut plus créer de nouveaux objets nécessitant un SID, comme les utilisateurs.   
+  - Notez les étapes et les résultats observés.    
+Une fois que le pool de RID du contrôleur de domaine s’épuise, la création des utilisateurs échoue.
 
 ### 2.4. PDC Emulator
 - **Scénario** : Simulation de panne.
