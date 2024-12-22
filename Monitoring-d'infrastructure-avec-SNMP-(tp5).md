@@ -158,6 +158,7 @@ CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON librenms.* TO 'librenms'@'localhost';
 EXIT;
 ```
+![image](https://github.com/user-attachments/assets/b4e8c602-09b9-49fb-9cc8-a95ad2f1a464)
 
 ---
 
