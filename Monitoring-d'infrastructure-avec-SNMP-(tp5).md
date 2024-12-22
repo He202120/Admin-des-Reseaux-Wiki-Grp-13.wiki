@@ -1,5 +1,7 @@
 # Déploiement simplifié de LibreNMS pour surveiller Proxmox
 
+Réalisé par Zanmo Wilfried et Charlier Martin
+
 ## 1. Introduction
 Ce guide explique comment installer LibreNMS directement sur une machine virtuelle Linux (Ubuntu) hébergée sur Proxmox. La configuration est simplifiée pour éviter des éléments complexes comme Docker ou des bases de données volumineuses tout en assurant la surveillance efficace des hôtes Proxmox via SNMP.
 
