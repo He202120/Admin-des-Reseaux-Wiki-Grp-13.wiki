@@ -21,13 +21,13 @@ Ce guide détaille l'installation de LibreNMS sur une machine virtuelle Debian h
 
 #### 3.1.1. Mettre à jour le système
 
-```bash
+```
 sudo apt update && sudo apt upgrade -y
 ```
 
 #### 3.1.2. Installer les dépendances nécessaires
 
-```bash
+```
 sudo apt install -y curl wget bash-completion gnupg apt-transport-https software-properties-common unzip lsb-release ca-certificates
 ```
 ![image](https://github.com/user-attachments/assets/089b6cff-d741-473c-8ac0-48a3ad1aeda8)
@@ -38,7 +38,7 @@ sudo apt install -y curl wget bash-completion gnupg apt-transport-https software
 
 Créez un utilisateur système dédié pour LibreNMS :
 
-```bash
+```
 sudo useradd librenms -d /opt/librenms -M -r -s "$(which bash)"
 ```
 ![image](https://github.com/user-attachments/assets/682416a2-5f98-4567-8d06-a734969b1f6a)
@@ -47,7 +47,7 @@ sudo useradd librenms -d /opt/librenms -M -r -s "$(which bash)"
 
 Clonez le dépôt officiel de LibreNMS dans le répertoire `/opt` :
 
-```bash
+```
 cd /opt
 sudo git clone https://github.com/librenms/librenms.git
 ```
@@ -58,7 +58,7 @@ sudo git clone https://github.com/librenms/librenms.git
 
 Attribuez les bonnes permissions aux fichiers et répertoires de LibreNMS :
 
-```bash
+```
 sudo chown -R librenms:librenms /opt/librenms
 sudo chmod 771 /opt/librenms
 sudo setfacl -d -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
@@ -71,7 +71,7 @@ sudo setfacl -R -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/boo
 
 Passez en utilisateur `librenms` et installez les dépendances PHP via Composer :
 
-```bash
+```
 su - librenms
 ./scripts/composer_wrapper.php install --no-dev
 exit
@@ -81,7 +81,7 @@ exit
 
 Si le script Composer échoue à cause d'un proxy, vous pouvez installer Composer manuellement :
 
-```bash
+```
 wget https://getcomposer.org/composer-stable.phar
 sudo mv composer-stable.phar /usr/bin/composer
 sudo chmod +x /usr/bin/composer
@@ -95,7 +95,7 @@ Assurez-vous de configurer le bon fuseau horaire dans les fichiers de configurat
 
 1. Éditez le fichier `php.ini` pour PHP-FPM et PHP CLI avec votre fuseaux horaire:
 
-```bash
+```
 sudo vi /etc/php/8.2/fpm/php.ini
 sudo vi /etc/php/8.2/cli/php.ini
 ```
@@ -110,7 +110,7 @@ date.timezone = "Etc/UTC"
 
 3. Configurez également le fuseau horaire du système :
 
-```bash
+```
 sudo timedatectl set-timezone Etc/UTC
 ```
 
@@ -122,7 +122,7 @@ sudo timedatectl set-timezone Etc/UTC
 
 Éditez le fichier de configuration de MariaDB pour activer certains paramètres recommandés :
 
-```bash
+```
 sudo vi /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 
@@ -137,7 +137,7 @@ lower_case_table_names=0
 
 Redémarrez MariaDB pour appliquer les changements :
 
-```bash
+```
 sudo systemctl enable mariadb
 sudo systemctl restart mariadb
 ```
@@ -146,7 +146,7 @@ sudo systemctl restart mariadb
 
 Connectez-vous à MariaDB et créez la base de données et l'utilisateur pour LibreNMS :
 
-```bash
+```
 mysql -u root
 ```
 
@@ -168,13 +168,13 @@ EXIT;
 
 Copiez la configuration de pool PHP-FPM pour LibreNMS :
 
-```bash
+```
 sudo cp /etc/php/8.2/fpm/pool.d/www.conf /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
 
 Éditez le fichier `librenms.conf` :
 
-```bash
+```
 sudo vi /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
 ![image](https://github.com/user-attachments/assets/604c98ad-9a41-4909-a673-059e9503ca03)
@@ -204,7 +204,7 @@ listen = /run/php-fpm-librenms.sock
 
 Redémarrez PHP-FPM pour appliquer les modifications :
 
-```bash
+```
 sudo systemctl restart php8.2-fpm
 ```
 
@@ -216,7 +216,7 @@ sudo systemctl restart php8.2-fpm
 
 Éditez la configuration Nginx pour LibreNMS :
 
-```bash
+```
 sudo vi /etc/nginx/sites-enabled/librenms.vhost
 ```
 
@@ -253,7 +253,7 @@ server {
 
 Supprimez la configuration par défaut de Nginx :
 
-```bash
+```
 sudo rm /etc/nginx/sites-enabled/default
 ```
 
@@ -261,7 +261,7 @@ sudo rm /etc/nginx/sites-enabled/default
 
 Redémarrez Nginx pour appliquer les changements :
 
-```bash
+```
 sudo systemctl reload nginx
 sudo systemctl restart php8.2-fpm
 ```
@@ -279,7 +279,7 @@ sudo systemctl restart php8.2-fpm
 2. Suivez l'assistant de configuration pour terminer l'installation.
 3. Configurez le cron job pour LibreNMS :
 
-```bash
+```
 sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
 ```
 
