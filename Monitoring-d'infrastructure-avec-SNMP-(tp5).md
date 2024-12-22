@@ -28,8 +28,9 @@ sudo apt update && sudo apt upgrade -y
 #### 3.1.2 Installer les dépendances nécessaires
 
 ```bash
-sudo apt install -y curl wget bash-completion gnupg apt-transport-https software-properties-common unzip lsb-release ca-certificates
+apt install apt-transport-https lsb-release ca-certificates wget acl curl fping git graphviz imagemagick mariadb-client mariadb-server mtr-tiny nginx-full nmap php-cli php-curl php-fpm php-gd php-gmp php-mbstring php-mysql php-snmp php-xml php-zip python3-dotenv python3-pymysql python3-redis python3-setuptools python3-systemd python3-pip rrdtool snmp snmpd unzip whois
 ```
+
 ![image](https://github.com/user-attachments/assets/f27c6e3c-5245-4977-b6ee-89b0c7088fc2)
 
 ---
