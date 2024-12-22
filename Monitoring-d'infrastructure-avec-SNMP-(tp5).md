@@ -104,7 +104,7 @@ sudo vi /etc/php/8.2/cli/php.ini
 
 2. Modifiez la ligne `date.timezone` pour qu'elle corresponde à votre fuseau horaire, par exemple :
 
-```ini
+```
 date.timezone = "Etc/UTC"
 ```
 
@@ -128,7 +128,7 @@ sudo vi /etc/mysql/mariadb.conf.d/50-server.cnf
 
 Ajoutez les lignes suivantes sous la section `[mysqld]` :
 
-```ini
+```
 innodb_file_per_table=1
 lower_case_table_names=0
 ```
@@ -152,7 +152,7 @@ mysql -u root
 
 Puis exécutez les commandes SQL suivantes :
 
-```sql
+```
 CREATE DATABASE librenms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON librenms.* TO 'librenms'@'localhost';
@@ -183,13 +183,13 @@ Dans ce fichier, modifiez les paramètres suivants :
 
 1. Changez `[www]` en `[librenms]` :
 
-```ini
+```
 [librenms]
 ```
 
 2. Changez l'utilisateur et le groupe en `librenms` :
 
-```ini
+```
 user = librenms
 group = librenms
 ```
@@ -222,7 +222,7 @@ sudo vi /etc/nginx/sites-enabled/librenms.vhost
 
 Ajoutez le bloc de configuration suivant, en ajustant le `server_name` :
 
-```nginx
+```
 server {
     listen      80;
     server_name librenms.example.com;
