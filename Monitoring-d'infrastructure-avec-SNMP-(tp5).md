@@ -177,6 +177,7 @@ sudo cp /etc/php/8.2/fpm/pool.d/www.conf /etc/php/8.2/fpm/pool.d/librenms.conf
 ```bash
 sudo vi /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
+![image](https://github.com/user-attachments/assets/604c98ad-9a41-4909-a673-059e9503ca03)
 
 Dans ce fichier, modifiez les paramètres suivants :
 
