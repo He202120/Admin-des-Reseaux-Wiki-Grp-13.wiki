@@ -41,6 +41,7 @@ Créez un utilisateur système dédié pour LibreNMS :
 ```bash
 sudo useradd librenms -d /opt/librenms -M -r -s "$(which bash)"
 ```
+![image](https://github.com/user-attachments/assets/682416a2-5f98-4567-8d06-a734969b1f6a)
 
 ### 3.3. Télécharger LibreNMS
 
