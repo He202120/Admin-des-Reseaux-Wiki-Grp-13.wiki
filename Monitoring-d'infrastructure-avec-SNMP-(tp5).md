@@ -2,16 +2,18 @@
 
 Réalisé par Zanmo Wilfried et Charlier Martin
 
+# Installation de LibreNMS sur une VM Debian hébergée sur Proxmox
+
 ## 1. Introduction
-Ce guide décrit l'installation de LibreNMS sur une machine virtuelle Debian, hébergée sur Proxmox, en suivant les recommandations officielles de la documentation LibreNMS disponible [ici](https://docs.librenms.org/Installation/Install-LibreNMS/). Le processus inclut les étapes nécessaires pour un déploiement fonctionnel sans Docker, en utilisant Nginx, PHP et MariaDB.
+Ce guide détaille l'installation de LibreNMS sur une machine virtuelle Debian hébergée sur Proxmox. Nous allons suivre les étapes nécessaires pour déployer LibreNMS sans utiliser Docker, en utilisant Nginx, PHP et MariaDB.
 
 ---
 
 ## 2. Prérequis
 
-- **Machine virtuelle Debian** : Debian 11 (ou version plus récente) avec un utilisateur disposant de privilèges sudo.
+- **Machine virtuelle Debian** : Debian 11 (ou plus récent) avec un utilisateur disposant de privilèges sudo.
 - **Configuration minimale recommandée** : 2 CPU, 2 Go de RAM, 20 Go de disque.
-- **Accès réseau** : La VM doit avoir accès aux serveurs SNMP à surveiller.
+- **Accès réseau** : La VM doit pouvoir accéder aux serveurs SNMP à surveiller.
 
 ---
 
@@ -19,157 +21,267 @@ Ce guide décrit l'installation de LibreNMS sur une machine virtuelle Debian, h�
 
 ### 3.1. Préparer le système
 
-#### 3.1.1 Mettre à jour le système
+#### 3.1.1. Mettre à jour le système
 
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
 
-#### 3.1.2 Installer les dépendances nécessaires
+#### 3.1.2. Installer les dépendances nécessaires
 
 ```bash
-apt install apt-transport-https lsb-release ca-certificates wget acl curl fping git graphviz imagemagick mariadb-client mariadb-server mtr-tiny nginx-full nmap php-cli php-curl php-fpm php-gd php-gmp php-mbstring php-mysql php-snmp php-xml php-zip python3-dotenv python3-pymysql python3-redis python3-setuptools python3-systemd python3-pip rrdtool snmp snmpd unzip whois
+sudo apt install -y curl wget bash-completion gnupg apt-transport-https software-properties-common unzip lsb-release ca-certificates
 ```
-
-![image](https://github.com/user-attachments/assets/f27c6e3c-5245-4977-b6ee-89b0c7088fc2)
-
----
-
-### 3.2. Installer PHP
-
-LibreNMS nécessite PHP 8.1 ou une version plus récente.
-
-1. Ajoutez le dépôt pour PHP :
-   ```bash
-   sudo apt install -y lsb-release apt-transport-https ca-certificates
-   sudo sh -c 'echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" > /etc/apt/sources.list.d/php.list'
-   wget -qO - https://packages.sury.org/php/apt.gpg | sudo apt-key add -
-   sudo apt update
-   ```
-
-2. Installez PHP et les extensions nécessaires :
-   ```bash
-   sudo apt install -y php-cli php-fpm php-mysql php-mbstring php-json php-curl php-xml php-common php-zip php-snmp php-bcmath php-gd
-   ```
-
-3. Vérifiez la version de PHP :
-   ```bash
-   php -v
-   ```
+![image](https://github.com/user-attachments/assets/089b6cff-d741-473c-8ac0-48a3ad1aeda8)
 
 ---
 
-### 3.3. Installer et configurer MariaDB
+### 3.2. Ajouter l'utilisateur LibreNMS
 
-#### 3.3.1 Installer MariaDB
+Créez un utilisateur système dédié pour LibreNMS :
 
 ```bash
-sudo apt install -y mariadb-server
+sudo useradd librenms -d /opt/librenms -M -r -s "$(which bash)"
 ```
 
-#### 3.3.2 Sécuriser MariaDB
+### 3.3. Télécharger LibreNMS
 
-Exécutez l’assistant de configuration :
+Clonez le dépôt officiel de LibreNMS dans le répertoire `/opt` :
+
 ```bash
-sudo mysql_secure_installation
+cd /opt
+sudo git clone https://github.com/librenms/librenms.git
 ```
 
-#### 3.3.3 Configurer la base de données pour LibreNMS
+---
 
-1. Connectez-vous à MariaDB :
-   ```bash
-   sudo mysql -u root -p
-   ```
+### 3.4. Définir les permissions
 
-2. Créez une base de données et un utilisateur pour LibreNMS :
-   ```sql
-   CREATE DATABASE librenms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-   CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
-   GRANT ALL PRIVILEGES ON librenms.* TO 'librenms'@'localhost';
-   FLUSH PRIVILEGES;
-   EXIT;
-   ```
+Attribuez les bonnes permissions aux fichiers et répertoires de LibreNMS :
+
+```bash
+sudo chown -R librenms:librenms /opt/librenms
+sudo chmod 771 /opt/librenms
+sudo setfacl -d -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
+sudo setfacl -R -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
+```
 
 ---
 
-### 3.4. Installer Nginx
+### 3.5. Installer les dépendances PHP
 
-1. Installez Nginx :
-   ```bash
-   sudo apt install -y nginx
-   ```
+Passez en utilisateur `librenms` et installez les dépendances PHP via Composer :
 
-2. Créez une configuration pour LibreNMS :
-   ```bash
-   sudo nano /etc/nginx/conf.d/librenms.conf
-   ```
+```bash
+su - librenms
+./scripts/composer_wrapper.php install --no-dev
+exit
+```
 
-   Collez-y le contenu suivant :
-   ```nginx
-   server {
-       listen 80;
-       server_name _;
+#### 3.5.1. Si une erreur se produit à cause d'un proxy
 
-       root /opt/librenms/html;
-       index index.php;
+Si le script Composer échoue à cause d'un proxy, vous pouvez installer Composer manuellement :
 
-       location / {
-           try_files $uri $uri/ /index.php?$query_string;
-       }
-
-       location ~ \.(php|phar)(/|$) {
-           fastcgi_pass unix:/var/run/php/php8.1-fpm.sock;
-           fastcgi_split_path_info ^(.+\.php)(/.+)$;
-           include fastcgi_params;
-           fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-           fastcgi_param PATH_INFO $fastcgi_path_info;
-           fastcgi_param HTTP_PROXY "";
-       }
-
-       location ~ /\.ht {
-           deny all;
-       }
-   }
-   ```
-
-3. Redémarrez Nginx :
-   ```bash
-   sudo systemctl restart nginx
-   ```
+```bash
+wget https://getcomposer.org/composer-stable.phar
+sudo mv composer-stable.phar /usr/bin/composer
+sudo chmod +x /usr/bin/composer
+```
 
 ---
 
-### 3.5. Installer LibreNMS
+### 3.6. Configurer le fuseau horaire PHP
 
-1. Clonez le dépôt de LibreNMS :
-   ```bash
-   sudo git clone https://github.com/librenms/librenms.git /opt/librenms
+Assurez-vous de configurer le bon fuseau horaire dans les fichiers de configuration PHP :
+
+1. Éditez le fichier `php.ini` pour PHP-FPM et PHP CLI :
+
+```bash
+sudo vi /etc/php/8.2/fpm/php.ini
+sudo vi /etc/php/8.2/cli/php.ini
+```
+
+2. Modifiez la ligne `date.timezone` pour qu'elle corresponde à votre fuseau horaire, par exemple :
+
+```ini
+date.timezone = "Etc/UTC"
+```
+
+3. Configurez également le fuseau horaire du système :
+
+```bash
+sudo timedatectl set-timezone Etc/UTC
+```
+
+---
+
+### 3.7. Configurer MariaDB
+
+#### 3.7.1. Modifier la configuration de MariaDB
+
+Éditez le fichier de configuration de MariaDB pour activer certains paramètres recommandés :
+
+```bash
+sudo vi /etc/mysql/mariadb.conf.d/50-server.cnf
+```
+
+Ajoutez les lignes suivantes sous la section `[mysqld]` :
+
+```ini
+innodb_file_per_table=1
+lower_case_table_names=0
+```
+
+#### 3.7.2. Redémarrer MariaDB
+
+Redémarrez MariaDB pour appliquer les changements :
+
+```bash
+sudo systemctl enable mariadb
+sudo systemctl restart mariadb
+```
+
+#### 3.7.3. Créer la base de données et l'utilisateur LibreNMS
+
+Connectez-vous à MariaDB et créez la base de données et l'utilisateur pour LibreNMS :
+
+```bash
+mysql -u root
+```
+
+Puis exécutez les commandes SQL suivantes :
+
+```sql
+CREATE DATABASE librenms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON librenms.* TO 'librenms'@'localhost';
+EXIT;
+```
+
+---
+
+### 3.8. Configurer PHP-FPM
+
+#### 3.8.1. Créer la configuration PHP-FPM pour LibreNMS
+
+Copiez la configuration de pool PHP-FPM pour LibreNMS :
+
+```bash
+sudo cp /etc/php/8.2/fpm/pool.d/www.conf /etc/php/8.2/fpm/pool.d/librenms.conf
+```
+
+Éditez le fichier `librenms.conf` :
+
+```bash
+sudo vi /etc/php/8.2/fpm/pool.d/librenms.conf
+```
+
+Dans ce fichier, modifiez les paramètres suivants :
+
+1. Changez `[www]` en `[librenms]` :
+
+```ini
+[librenms]
+```
+
+2. Changez l'utilisateur et le groupe en `librenms` :
+
+```ini
+user = librenms
+group = librenms
+```
+
+3. Modifiez le chemin d'écoute pour qu'il corresponde à celui utilisé par Nginx :
+
+```ini
+listen = /run/php-fpm-librenms.sock
+```
+
+#### 3.8.2. Redémarrer PHP-FPM
+
+Redémarrez PHP-FPM pour appliquer les modifications :
+
+```bash
+sudo systemctl restart php8.2-fpm
+```
+
+---
+
+### 3.9. Configurer le serveur web Nginx
+
+#### 3.9.1. Créer la configuration Nginx pour LibreNMS
+
+Éditez la configuration Nginx pour LibreNMS :
+
+```bash
+sudo vi /etc/nginx/sites-enabled/librenms.vhost
+```
+
+Ajoutez le bloc de configuration suivant, en ajustant le `server_name` :
+
+```nginx
+server {
+    listen      80;
+    server_name librenms.example.com;
+    root        /opt/librenms/html;
+    index       index.php;
+
+    charset utf-8;
+    gzip on;
+    gzip_types text/css application/javascript text/javascript application/x-javascript image/svg+xml text/plain text/xsd text/xsl text/xml image/x-icon;
+
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location ~ [^/]\.php(/|$) {
+        fastcgi_pass unix:/run/php-fpm-librenms.sock;
+        fastcgi_split_path_info ^(.+\.php)(/.+)$;
+        include fastcgi.conf;
+    }
+
+    location ~ /\.(?!well-known).* {
+        deny all;
+    }
+}
+```
+
+#### 3.9.2. Supprimer la configuration par défaut
+
+Supprimez la configuration par défaut de Nginx :
+
+```bash
+sudo rm /etc/nginx/sites-enabled/default
+```
+
+#### 3.9.3. Redémarrer Nginx
+
+Redémarrez Nginx pour appliquer les changements :
+
+```bash
+sudo systemctl reload nginx
+sudo systemctl restart php8.2-fpm
+```
+
+---
+
+### 3.10. Finaliser l'installation
+
+1. Accédez à LibreNMS dans votre navigateur :
+
+   ```
+   http://<IP_VM_Debian>
    ```
 
-2. Ajoutez un utilisateur système pour LibreNMS :
-   ```bash
-   sudo useradd librenms -d /opt/librenms -M -r
-   sudo chown -R librenms:librenms /opt/librenms
-   ```
+2. Suivez l'assistant de configuration pour terminer l'installation.
+3. Configurez le cron job pour LibreNMS :
 
-3. Installez les dépendances PHP via Composer :
-   ```bash
-   sudo su - librenms
-   ./scripts/composer_wrapper.php install --no-dev
-   exit
-   ```
+```bash
+sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
+```
 
-   **Note** : Si un proxy est utilisé pour accéder à Internet, le script ci-dessus peut échouer. Dans ce cas, vous pouvez installer Composer manuellement avec les commandes suivantes :
-   ```bash
-   wget https://getcomposer.org/composer-stable.phar
-   mv composer-stable.phar /usr/bin/composer
-   chmod +x /usr/bin/composer
-   ```
+---
 
-4. Configurez les permissions des répertoires :
-   ```bash
-   sudo chown -R librenms:librenms /opt/librenms
-   sudo chmod 771 /opt/librenms
-   sudo setfacl -d -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
-   sudo setfacl -R -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
-   ```
+## 4. Conclusion
+
+Ce guide vous permet d'installer et de configurer LibreNMS sur une VM Debian et de surveiller vos hôtes via SNMP. Pour plus de détails, vous pouvez consulter la [documentation officielle de LibreNMS](https://docs.librenms.org/).
