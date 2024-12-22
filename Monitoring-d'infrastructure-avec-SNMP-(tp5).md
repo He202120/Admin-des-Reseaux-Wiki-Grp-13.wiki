@@ -93,12 +93,14 @@ sudo chmod +x /usr/bin/composer
 
 Assurez-vous de configurer le bon fuseau horaire dans les fichiers de configuration PHP :
 
-1. Éditez le fichier `php.ini` pour PHP-FPM et PHP CLI :
+1. Éditez le fichier `php.ini` pour PHP-FPM et PHP CLI avec votre fuseaux horaire:
 
 ```bash
 sudo vi /etc/php/8.2/fpm/php.ini
 sudo vi /etc/php/8.2/cli/php.ini
 ```
+![image](https://github.com/user-attachments/assets/5160ca17-ddbc-4cd4-9725-f2a17bf7b774)
+
 
 2. Modifiez la ligne `date.timezone` pour qu'elle corresponde à votre fuseau horaire, par exemple :
 
