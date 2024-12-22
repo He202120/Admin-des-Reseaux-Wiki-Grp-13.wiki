@@ -32,6 +32,7 @@ sudo apt update && sudo apt upgrade -y
 ```bash
 sudo apt install -y curl wget bash-completion gnupg apt-transport-https software-properties-common unzip
 ```
+![image](https://github.com/user-attachments/assets/87502a2c-ca7a-4735-a230-3e912e0832ed)
 
 ---
 
