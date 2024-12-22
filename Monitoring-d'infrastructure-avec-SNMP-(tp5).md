@@ -284,7 +284,13 @@ sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
 ```
 
 ---
+## 4. Ajouter une device
 
-## 4. Conclusion
+
+![image](https://github.com/user-attachments/assets/f9226c1d-84a0-4212-b08a-0e79385497d6)
+![image](https://github.com/user-attachments/assets/fbb4a556-90e7-4151-a584-d79482237e1a)
+
+---
+## 5. Conclusion
 
 Ce guide vous permet d'installer et de configurer LibreNMS sur une VM Debian et de surveiller vos hôtes via SNMP. Pour plus de détails, vous pouvez consulter la [documentation officielle de LibreNMS](https://docs.librenms.org/).
