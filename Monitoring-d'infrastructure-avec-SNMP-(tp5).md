@@ -196,7 +196,7 @@ group = librenms
 
 3. Modifiez le chemin d'écoute pour qu'il corresponde à celui utilisé par Nginx :
 
-```ini
+```
 listen = /run/php-fpm-librenms.sock
 ```
 
