@@ -304,7 +304,7 @@ Voici comment cela se complète et vous pouvez renseigner votre ip de votre prox
 1. **Connexion et installation de SNMP**  
    Nous nous connectons à notre hyperviseur et installons SNMP en exécutant la commande suivante :
    
-   ```bash
+   ```
    apt install snmpd
    ```
 
@@ -313,27 +313,26 @@ Voici comment cela se complète et vous pouvez renseigner votre ip de votre prox
 
    Nous remplaçons les lignes concernant les propriétés `agentAddress` et `rocommunity` par les lignes suivantes :
    
-   ```text
+   ```
    agentAddress udp:161
    rocommunity public default -V systemonly
    ```
+![image](https://github.com/user-attachments/assets/5cf9fedb-5a4f-414f-8e1c-267aef02bcec)
 
 
 3. **Redémarrage du service SNMPD**  
    Nous redémarrons ensuite le service SNMPD afin d'appliquer les changements :
    
-   ```bash
+   ```
    systemctl restart snmpd
    ```
 
 4. **Ajout de l'hyperviseur à la page de monitoring**  
    Une fois SNMP installé sur l'hyperviseur, nous retournons sur la page d'ajout d'un node, remplissons les informations nécessaires, puis ajoutons l'hyperviseur en appuyant sur le bouton "Add device".
 
-   Nous constatons que l'hyperviseur a été correctement ajouté.
-
 
 5. **Ajout du deuxième hyperviseur**  
-   Nous répétons les mêmes étapes pour ajouter notre deuxième hyperviseur "hyp-stu-242".
+   Nous répétons les mêmes étapes pour ajouter notre deuxième hyperviseur "hyp-stu-213".
 
 
 ---
