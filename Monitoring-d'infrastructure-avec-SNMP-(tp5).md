@@ -284,13 +284,59 @@ sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
 ```
 
 ---
-## 4. Ajouter une device
-
-
-![image](https://github.com/user-attachments/assets/f9226c1d-84a0-4212-b08a-0e79385497d6)
-![image](https://github.com/user-attachments/assets/fbb4a556-90e7-4151-a584-d79482237e1a)
+## 4. Confirmation de l'installation
+Rendez-vous sur une machine qui est dans le même réseau que votre serveur de monitoring (exemple votre windows server) et connectez-vous avec l'ip de votre serveur de monitoring.
+![image](https://github.com/user-attachments/assets/0f172ca0-012a-495e-aed3-e5dfdf08caf7)
 
 ---
-## 5. Conclusion
+## 5. Ajouter une device
+
+
+![image](https://github.com/user-attachments/assets/f9226c1d-84a0-4212-b08a-0e79385497d6)  
+![image](https://github.com/user-attachments/assets/fbb4a556-90e7-4151-a584-d79482237e1a)  
+Voici comment cela se complète et vous pouvez renseigner votre ip de votre proxmox dans le carré rouge.  
+![image](https://github.com/user-attachments/assets/e4bf680f-181b-4178-b21e-d804277ec361)
+
+---
+
+## 6. Installation et configuration de SNMP sur l'hyperviseur
+
+1. **Connexion et installation de SNMP**  
+   Nous nous connectons à notre hyperviseur et installons SNMP en exécutant la commande suivante :
+   
+   ```bash
+   apt install snmpd
+   ```
+
+2. **Configuration du fichier SNMP**  
+   Ensuite, nous configurons le fichier `/etc/snmp/snmpd.conf` pour ajouter les paramètres nécessaires, notamment l'accès SNMP depuis la machine de monitoring.
+
+   Nous remplaçons les lignes concernant les propriétés `agentAddress` et `rocommunity` par les lignes suivantes :
+   
+   ```text
+   agentAddress udp:161
+   rocommunity public default -V systemonly
+   ```
+
+
+3. **Redémarrage du service SNMPD**  
+   Nous redémarrons ensuite le service SNMPD afin d'appliquer les changements :
+   
+   ```bash
+   systemctl restart snmpd
+   ```
+
+4. **Ajout de l'hyperviseur à la page de monitoring**  
+   Une fois SNMP installé sur l'hyperviseur, nous retournons sur la page d'ajout d'un node, remplissons les informations nécessaires, puis ajoutons l'hyperviseur en appuyant sur le bouton "Add device".
+
+   Nous constatons que l'hyperviseur a été correctement ajouté.
+
+
+5. **Ajout du deuxième hyperviseur**  
+   Nous répétons les mêmes étapes pour ajouter notre deuxième hyperviseur "hyp-stu-242".
+
+
+---
+## 7. Conclusion
 
 Ce guide vous permet d'installer et de configurer LibreNMS sur une VM Debian et de surveiller vos hôtes via SNMP. Pour plus de détails, vous pouvez consulter la [documentation officielle de LibreNMS](https://docs.librenms.org/).
